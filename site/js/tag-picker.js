@@ -83,7 +83,7 @@ function appendValueControls(chip,filter) {
     return;
   }
   if (def.type==='choice') {
-    const choices = [['', 'Any issuer'], ...editionTagValues(filter.concept).map(value => [value, value])];
+    const choices = [['', 'Any '+def.name.toLowerCase()], ...editionTagValues(filter.concept).map(value => [value, value])];
     chip.append(chipSelect(name, choices, filter.value, value => {
       filter.value=value;renderResults();
     }));

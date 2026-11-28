@@ -1,18 +1,29 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFile, readdir, stat} from 'node:fs/promises';
-import {runInNewContext} from 'node:vm';
+import {editionMapPaths, readCatalog} from './catalog-data.mjs';
 
 const site = new URL('../site/', import.meta.url);
-const files = ['source-data.js', 'collection.js'];
-const scripts = await Promise.all(files.map(name => readFile(new URL('js/' + name, site), 'utf8')));
-const {sourceDocuments, sourcePassages, provisions, concepts} = runInNewContext(
-  scripts.join('\n') + '\n({sourceDocuments, sourcePassages, provisions, concepts})');
+const {sourceDocuments, sourcePassages, sourceImagePath, provisions, concepts, libraryRules, passageSteps} = await readCatalog();
+const sourceIds = new Set();
+const sourceHashes = new Set();
+const mappedSources = new Set(provisions.map(record => record.doc));
 
 for (const [key, doc] of Object.entries(sourceDocuments)) {
+  assert(!sourceIds.has(doc.id), 'Duplicate source edition ID: ' + doc.id);
+  assert(!sourceHashes.has(doc.sha256), 'Duplicate source PDF: ' + doc.id);
+  assert(mappedSources.has(key), 'Source has no mapped provisions: ' + doc.id);
+  sourceIds.add(doc.id);
+  sourceHashes.add(doc.sha256);
   const bytes = await readFile(new URL(doc.pdf, site));
   assert.equal(bytes.subarray(0, 5).toString(), '%PDF-', key);
   assert.equal(createHash('sha256').update(bytes).digest('hex'), doc.sha256, doc.pdf);
+  for (const path of editionMapPaths(doc)) assert((await stat(new URL(path, site))).isFile(), path);
+  for (const maps of [libraryRules, passageSteps]) {
+    for (const id of Object.keys(maps[key])) {
+      assert.equal(sourcePassages[id]?.doc, key, 'Map passage belongs to a different edition: ' + id);
+    }
+  }
 }
 
 for (const [id, proof] of Object.entries(sourcePassages)) {
@@ -23,13 +34,16 @@ for (const [id, proof] of Object.entries(sourcePassages)) {
   for (const [left, top, right, bottom] of proof.boxes) {
     assert(left >= 0 && left < right && right <= width && top >= 0 && top < bottom && bottom <= height, id);
   }
-  const image = proof.image || proof.doc + '-' + proof.page + '.webp';
-  assert((await stat(new URL('assets/' + image, site))).isFile(), image);
+  const image = sourceImagePath(proof);
+  assert((await stat(new URL(image, site))).isFile(), image);
 }
 
 assert.equal(new Set(provisions.map(record => record.id)).size, provisions.length, 'Duplicate provision ID');
 for (const record of provisions) {
   assert.equal(sourcePassages[record.passage]?.doc, record.doc, record.id);
+  const map = libraryRules[record.doc][record.passage];
+  assert(map?.rules?.length || map?.classifications?.length, 'Missing Logic map: ' + record.id);
+  assert(passageSteps[record.doc][record.passage]?.length, 'Missing Semantic map: ' + record.id);
   assert(record.tags.length, 'Untagged provision: ' + record.id);
   for (const tag of record.tags) {
     assert(concepts[tag.concept] && tag.proofs.length, record.id + ' ' + tag.label);
@@ -39,6 +53,10 @@ for (const record of provisions) {
 
 for (const name of (await readdir(site)).filter(name => name.endsWith('.html'))) {
   const html = await readFile(new URL(name, site), 'utf8');
+  if (name === 'library.html' || name === 'index.html') {
+    assert(html.includes('src="js/source-catalog.js"'), 'Missing generated catalog: ' + name);
+    assert(!/<script\b[^>]*src="assets\//.test(html), 'Per-edition script registration in ' + name);
+  }
   for (const [, path] of html.matchAll(/(?:src|href)="([^"#]+)"/g)) {
     const url = new URL(path, site);
     if (url.protocol === 'file:') assert((await stat(url)).isFile(), name + ' ' + path);

@@ -13,7 +13,7 @@ function sourceCrop(proof, bounds, highlight) {
   const frame = element('div','crop');
   frame.style.aspectRatio = w+' / '+h;
   const img = element('img');
-  img.src = 'assets/'+(proof.image || proof.doc+'-'+proof.page+'.webp');
+  img.src = sourceImagePath(proof);
   img.alt = '';
   Object.assign(img.style,{width:(proof.size?.[0] || 612)/w*100+'%',left:-x/w*100+'%',top:-y/h*100+'%'});
   frame.append(img);

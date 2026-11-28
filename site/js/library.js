@@ -5,14 +5,10 @@ const libraryEntries = new Map();
 let selectedFile = Object.keys(sourceDocuments)[0];
 let selectedView = 'info';
 
-function filename(doc) {
-  return doc.pdf.split('/').at(-1);
-}
-
 function appendEditions(parent, files) {
   const years = Map.groupBy(files, ([, doc]) => doc.year);
   for (const [year, editions] of [...years].sort(([a], [b]) => b - a)) {
-    editions.sort(([, a], [, b]) => (b.published || '').localeCompare(a.published || '') || filename(a).localeCompare(filename(b)));
+    editions.sort(([, a], [, b]) => (b.published || '').localeCompare(a.published || '') || a.filename.localeCompare(b.filename));
     for (const [key, doc] of editions) {
       const entry = button(String(year), 'library-entry', () => {
         selectedFile = key;
@@ -22,7 +18,7 @@ function appendEditions(parent, files) {
           byId('library-panel').focus();
         }
       });
-      const file = filename(doc);
+      const file = doc.filename;
       entry.title = file;
       if (editions.length > 1) entry.append(element('span', 'edition-filename', file));
       entry.setAttribute('aria-label', doc.title + ', ' + year + (editions.length > 1 ? ', ' + file : ''));
@@ -32,11 +28,11 @@ function appendEditions(parent, files) {
   }
 }
 
-function appendIndexGroups(parent, files, fields) {
-  const [field, ...remaining] = fields;
-  const groups = Map.groupBy(files, ([, doc]) => doc[field]);
+function appendIndexGroups(parent, files, levels = sourceIndexLevels) {
+  const [[level, folderName], ...remaining] = levels;
+  const groups = Map.groupBy(files, ([, doc]) => folderName(doc));
   for (const [name, members] of [...groups].sort(([a], [b]) => a.localeCompare(b))) {
-    const branch = element('details', 'index-branch index-' + field);
+    const branch = element('details', 'index-branch index-' + level);
     branch.open = true;
     branch.append(element('summary', '', name));
     const children = element('div', 'index-children');
@@ -54,7 +50,7 @@ function renderEditionInfo(doc, records) {
   title.lang = doc.language || 'nb';
   const fields = element('dl');
   for (const [label, value] of [
-    ['Source ID', doc.id], ['Jurisdiction', new Intl.DisplayNames(['en'], {type:'region'}).of(doc.jurisdiction)],
+    ['Source ID', doc.id], ['Jurisdiction', sourceCountry(doc)],
     ['Issued by', doc.authority], ['Edition', doc.edition],
     ['Published', doc.published], ['Effective from', doc.effective], ['Extent', doc.pages + ' pages']
   ]) {
@@ -87,7 +83,7 @@ function renderEditionPdf(doc) {
   link.rel = 'noopener';
   toolbar.append(element('span', '', doc.pages + ' pages'), link);
   const frame = element('iframe');
-  frame.title = filename(doc) + ' · original PDF';
+  frame.title = doc.filename + ' · original PDF';
   frame.src = doc.pdf;
   view.append(toolbar, frame);
   return view;
@@ -99,32 +95,37 @@ function renderLibraryPanel() {
     else entry.removeAttribute('aria-current');
   }
   const tabId = 'tab-' + selectedView;
+  const doc = sourceDocuments[selectedFile];
   for (const tab of libraryTabs) {
     const current = tab.id === tabId;
     tab.setAttribute('aria-selected', String(current));
     tab.tabIndex = current ? 0 : -1;
+    tab.disabled = !doc;
   }
   const panel = byId('library-panel');
   panel.setAttribute('aria-labelledby', tabId);
-  const doc = sourceDocuments[selectedFile];
+  if (!doc) {
+    panel.replaceChildren(element('p', 'analysis-note', 'No source editions are available.'));
+    return;
+  }
   const records = provisions.filter(record => record.doc === selectedFile)
     .sort((a, b) => a.section - b.section || a.paragraph - b.paragraph);
   const header = element('header', 'library-heading');
-  header.append(element('p', 'library-location', filename(doc)), element('h1', '', doc.title));
+  header.append(element('p', 'library-location', doc.filename), element('h1', '', doc.title));
   const view = selectedView === 'info' ? renderEditionInfo(doc, records)
     : selectedView === 'pdf' ? renderEditionPdf(doc) : renderFileAnalysis(records, selectedView);
   panel.replaceChildren(header, view);
 }
 
 function showSelection() {
-  const query = new URLSearchParams({file:filename(sourceDocuments[selectedFile]), view:selectedView});
+  const query = new URLSearchParams({file:sourceDocuments[selectedFile].filename, view:selectedView});
   history.replaceState(null, '', '#' + query);
   renderLibraryPanel();
 }
 
 function readSelection() {
   const query = new URLSearchParams(location.hash.slice(1));
-  const file = Object.entries(sourceDocuments).find(([, doc]) => filename(doc) === query.get('file'));
+  const file = Object.entries(sourceDocuments).find(([, doc]) => doc.filename === query.get('file'));
   if (file) {
     selectedFile = file[0];
     let branch = libraryEntries.get(selectedFile).closest('.index-branch');
@@ -154,7 +155,7 @@ libraryTabs.forEach((tab, index) => {
   });
 });
 
-appendIndexGroups(byId('library-tree'), Object.entries(sourceDocuments), ['authority', 'category', 'title']);
+appendIndexGroups(byId('library-tree'), Object.entries(sourceDocuments));
 indexDrawer.open = !narrowLibrary.matches;
 narrowLibrary.addEventListener('change', () => { indexDrawer.open = !narrowLibrary.matches; });
 window.addEventListener('hashchange', readSelection);

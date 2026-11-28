@@ -1,0 +1,687 @@
+{
+  "document": {
+    "libraryRegion": "EU",
+    "jurisdiction": "NO",
+    "id": "RSR 06-2025",
+    "title": "Endring av passasjerskipsregelverk i forbindelse med ikrafttredelse av EU-regelverk",
+    "short": "Endring av passasjerskipsregelverk 2025",
+    "authority": "Sjøfartsdirektoratet",
+    "category": "Regelverksrundskriv",
+    "edition": "RSR 06-2025 · 25.06.2025",
+    "year": 2025,
+    "language": "nb",
+    "filename": "rsr-06-2025-.pdf",
+    "publisher": "https://www.sdir.no/contentassets/c5cf84d726f8475c87258d5a33ee0ed0/rsr-06-2025-.pdf",
+    "publisherName": "Sjøfartsdirektoratet",
+    "sha256": "b5573075903fbf58c5d22c77633f91ed2edc761acfa4f8ae1427dd0fa0c7551c",
+    "pages": 4,
+    "tagEvidence": {
+      "authority": "passasjer2025-issuer"
+    },
+    "officialTitle": "Endring av passasjerskipsregelverk i forbindelse med ikrafttredelse av direktiv 2017/2108, 2017/2109, 2017/2110, 2023/946 og forordning 2020/411 i EØS-avtalen",
+    "country": "Norway"
+  },
+  "passages": {
+    "passasjer2025-issuer": {
+      "doc": "passasjer2025",
+      "page": 1,
+      "citation": "RSR 06-2025",
+      "text": "Sjøfartsdirektoratet har fastsatt endringer i flere forskrifter som følge av ikrafttredelse i EØS-avtalen av",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          65.16,
+          271.74,
+          524.45,
+          284.55
+        ]
+      ]
+    },
+    "passasjer2025-1": {
+      "doc": "passasjer2025",
+      "page": 2,
+      "citation": "3 Registrering av ombordværende",
+      "text": "Reglene i direktiv 2017/2109 medførte endringer i direktiv 98/41/EF om registrering av personer som reiser med passasjerskip i EØS-området. Den 9. oktober 2023 fastsatte Sjøfartsdirektoratet endringer i forskrift 6. september 1999 nr. 1047 om opptelling og registrering av ombordværende på passasjerskip slik at denne er i samsvar med direktiv 2017/2109, se regelverksrundskriv RSR 6-20235. Ikrafttredelse av dette direktivet medfører dermed ingen regelverksendringer i norsk rett, men EØS-referansen i forskriften oppdateres.",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          65.15,
+          547.36,
+          517.73,
+          560.17
+        ],
+        [
+          65.15,
+          560.8,
+          521.74,
+          573.6
+        ],
+        [
+          65.14,
+          574.23,
+          525.1,
+          587.04
+        ],
+        [
+          65.14,
+          587.63,
+          529.03,
+          600.52
+        ],
+        [
+          65.16,
+          601.15,
+          490.56,
+          613.95
+        ],
+        [
+          65.16,
+          614.58,
+          168.62,
+          627.39
+        ]
+      ]
+    },
+    "passasjer2025-2": {
+      "doc": "passasjer2025",
+      "page": 3,
+      "citation": "4 Inspeksjonsordning for passasjerskip",
+      "text": "Den nye forskriften gjelder for norske rutegående roro-passasjerskip eller hurtiggående passasjerfartøy som går mellom Norge og tredjeland, samt norske fartøy med EU-klasse A som opererer innenriks. Dette er angitt i virkeområdebestemmelsen i § 1.",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          65.16,
+          466.85,
+          526.25,
+          479.65
+        ],
+        [
+          65.16,
+          480.28,
+          532.4,
+          493.09
+        ],
+        [
+          65.15,
+          493.72,
+          257.14,
+          506.52
+        ]
+      ]
+    },
+    "passasjer2025-3": {
+      "doc": "passasjer2025",
+      "page": 3,
+      "citation": "4 Inspeksjonsordning for passasjerskip",
+      "text": "Paragraf 2 til 4 angir hvilke kontroller som skal gjennomføres av disse skipene. Det skal gjennomføres en kontroll før skipet settes inn i rute, hvor skipet kontrolleres opp mot kravene og kontrollpunktene i vedlegg 1 og 2. Sjøfartsdirektoratet kan akseptere en utsettelse av kontrollen inntil en måned etter oppstart av ruten dersom vilkårene i § 2 tredje ledd er oppfylt.",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          65.15,
+          520.59,
+          530.11,
+          533.4
+        ],
+        [
+          65.15,
+          533.92,
+          506.12,
+          546.72
+        ],
+        [
+          65.15,
+          547.35,
+          507.22,
+          560.16
+        ],
+        [
+          65.15,
+          560.79,
+          344.39,
+          573.59
+        ]
+      ]
+    },
+    "passasjer2025-4": {
+      "doc": "passasjer2025",
+      "page": 3,
+      "citation": "4 Inspeksjonsordning for passasjerskip",
+      "text": "Etter oppstart i ruten skal det gjennomføres en årlig kontroll som verifiserer samsvar med kravene i vedlegg 2. I tillegg skal det gjennomføres en kontroll mens skipet er underveis, hvor kravene i vedlegg 3 verifiseres. Kontroll mens skipet er underveis skal skje mellom fire og åtte måneder etter både den første og den årlige kontrollen.",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          65.15,
+          587.66,
+          509.23,
+          600.46
+        ],
+        [
+          65.15,
+          601.09,
+          526.72,
+          613.9
+        ],
+        [
+          65.15,
+          614.53,
+          535.02,
+          627.34
+        ],
+        [
+          65.15,
+          627.96,
+          174.47,
+          640.77
+        ]
+      ]
+    },
+    "passasjer2025-5": {
+      "doc": "passasjer2025",
+      "page": 3,
+      "citation": "4 Inspeksjonsordning for passasjerskip",
+      "text": "Av § 4 fremgår det at skipet som hovedregel også skal gjennomgå kontroll dersom det er gjennomført reparasjoner eller større endringer, eller skipet bytter rederi eller klasseselskap. Sjøfartsdirektoratet kan gjøre unntak fra dette kravet basert på kriteriene i § 4 andre punktum.",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          65.14,
+          654.73,
+          519.76,
+          667.53
+        ],
+        [
+          65.14,
+          668.16,
+          530.25,
+          680.97
+        ],
+        [
+          65.14,
+          681.6,
+          380.29,
+          694.4
+        ]
+      ]
+    }
+  },
+  "provisions": [
+    {
+      "id": "passasjer2025-1",
+      "doc": "passasjer2025",
+      "section": 1,
+      "paragraph": 1,
+      "cite": "3 Registrering av ombordværende",
+      "title": "Oppdatering av EØS-referansen for ombordregistrering",
+      "topic": "Passenger ship inspections",
+      "passage": "passasjer2025-1",
+      "tags": [
+        {
+          "concept": "passengerInspection",
+          "label": "Passenger ship inspections",
+          "role": "Reference",
+          "proofs": [
+            "passasjer2025-1"
+          ]
+        },
+        {
+          "concept": "amendment",
+          "label": "Regulatory amendment",
+          "role": "Reference",
+          "proofs": [
+            "passasjer2025-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passasjer2025-2",
+      "doc": "passasjer2025",
+      "section": 2,
+      "paragraph": 1,
+      "cite": "4 Inspeksjonsordning for passasjerskip",
+      "title": "Virkeområdet for kontroll av rutegående fartøy",
+      "topic": "Passenger ship inspections",
+      "passage": "passasjer2025-2",
+      "tags": [
+        {
+          "concept": "passengerInspection",
+          "label": "Passenger ship inspections",
+          "role": "Scope",
+          "proofs": [
+            "passasjer2025-2"
+          ]
+        },
+        {
+          "concept": "amendment",
+          "label": "Regulatory amendment",
+          "role": "Reference",
+          "proofs": [
+            "passasjer2025-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passasjer2025-3",
+      "doc": "passasjer2025",
+      "section": 3,
+      "paragraph": 1,
+      "cite": "4 Inspeksjonsordning for passasjerskip",
+      "title": "Kontroll før ruteoppstart og vilkår for utsettelse",
+      "topic": "Passenger ship inspections",
+      "passage": "passasjer2025-3",
+      "tags": [
+        {
+          "concept": "passengerInspection",
+          "label": "Passenger ship inspections",
+          "role": "Requirement",
+          "proofs": [
+            "passasjer2025-3"
+          ]
+        },
+        {
+          "concept": "amendment",
+          "label": "Regulatory amendment",
+          "role": "Reference",
+          "proofs": [
+            "passasjer2025-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passasjer2025-4",
+      "doc": "passasjer2025",
+      "section": 4,
+      "paragraph": 1,
+      "cite": "4 Inspeksjonsordning for passasjerskip",
+      "title": "Årlig kontroll og kontroll underveis",
+      "topic": "Passenger ship inspections",
+      "passage": "passasjer2025-4",
+      "tags": [
+        {
+          "concept": "passengerInspection",
+          "label": "Passenger ship inspections",
+          "role": "Requirement",
+          "proofs": [
+            "passasjer2025-4"
+          ]
+        },
+        {
+          "concept": "amendment",
+          "label": "Regulatory amendment",
+          "role": "Reference",
+          "proofs": [
+            "passasjer2025-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passasjer2025-5",
+      "doc": "passasjer2025",
+      "section": 5,
+      "paragraph": 1,
+      "cite": "4 Inspeksjonsordning for passasjerskip",
+      "title": "Kontroll etter endringer i fartøyet eller driften",
+      "topic": "Passenger ship inspections",
+      "passage": "passasjer2025-5",
+      "tags": [
+        {
+          "concept": "passengerInspection",
+          "label": "Passenger ship inspections",
+          "role": "Requirement",
+          "proofs": [
+            "passasjer2025-5"
+          ]
+        },
+        {
+          "concept": "amendment",
+          "label": "Regulatory amendment",
+          "role": "Reference",
+          "proofs": [
+            "passasjer2025-5"
+          ]
+        }
+      ]
+    }
+  ],
+  "logic": {
+    "passasjer2025-1": {
+      "rules": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "Reglene i direktiv 2017/2109 medførte endringer i direktiv 98/41/EF om registrering av personer som reiser med passasjerskip i EØS-området. Den 9. oktober 2023 fastsatte Sjøfartsdirektoratet endringer i forskrift 6. september 1999 nr. 1047 om opptelling og registrering av ombordværende på passasjerskip slik at denne er i samsvar med direktiv 2017/2109, se regelverksrundskriv RSR 6-20235. Ikrafttredelse av dette direktivet medfører dermed ingen regelverksendringer i norsk rett, men EØS-referansen i forskriften oppdateres.",
+              "proof": "passasjer2025-1"
+            }
+          ]
+        }
+      ]
+    },
+    "passasjer2025-2": {
+      "rules": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "Den nye forskriften gjelder for norske rutegående roro-passasjerskip eller hurtiggående passasjerfartøy som går mellom Norge og tredjeland, samt norske fartøy med EU-klasse A som opererer innenriks. Dette er angitt i virkeområdebestemmelsen i § 1.",
+              "proof": "passasjer2025-2"
+            }
+          ]
+        }
+      ]
+    },
+    "passasjer2025-3": {
+      "rules": [
+        {
+          "when": [
+            {
+              "text": "før skipet settes inn i rute",
+              "proof": "passasjer2025-3"
+            }
+          ],
+          "then": [
+            {
+              "text": "Det skal gjennomføres en kontroll før skipet settes inn i rute, hvor skipet kontrolleres opp mot kravene og kontrollpunktene i vedlegg 1 og 2.",
+              "proof": "passasjer2025-3"
+            }
+          ],
+          "refs": [
+            {
+              "text": "vedlegg 1 og 2",
+              "proof": "passasjer2025-3"
+            }
+          ]
+        },
+        {
+          "when": [
+            {
+              "text": "vilkårene i § 2 tredje ledd er oppfylt",
+              "proof": "passasjer2025-3"
+            }
+          ],
+          "then": [
+            {
+              "text": "Sjøfartsdirektoratet kan akseptere en utsettelse av kontrollen inntil en måned etter oppstart av ruten",
+              "proof": "passasjer2025-3"
+            }
+          ],
+          "refs": [
+            {
+              "text": "§ 2 tredje ledd",
+              "proof": "passasjer2025-3"
+            }
+          ]
+        }
+      ]
+    },
+    "passasjer2025-4": {
+      "rules": [
+        {
+          "when": [
+            {
+              "text": "Etter oppstart i ruten",
+              "proof": "passasjer2025-4"
+            }
+          ],
+          "then": [
+            {
+              "text": "skal det gjennomføres en årlig kontroll som verifiserer samsvar med kravene i vedlegg 2.",
+              "proof": "passasjer2025-4"
+            }
+          ],
+          "refs": [
+            {
+              "text": "vedlegg 2",
+              "proof": "passasjer2025-4"
+            }
+          ]
+        },
+        {
+          "when": [
+            {
+              "text": "mens skipet er underveis",
+              "proof": "passasjer2025-4"
+            }
+          ],
+          "then": [
+            {
+              "text": "I tillegg skal det gjennomføres en kontroll mens skipet er underveis, hvor kravene i vedlegg 3 verifiseres.",
+              "proof": "passasjer2025-4"
+            },
+            {
+              "text": "Kontroll mens skipet er underveis skal skje mellom fire og åtte måneder etter både den første og den årlige kontrollen.",
+              "proof": "passasjer2025-4"
+            }
+          ],
+          "refs": [
+            {
+              "text": "vedlegg 3",
+              "proof": "passasjer2025-4"
+            }
+          ]
+        }
+      ]
+    },
+    "passasjer2025-5": {
+      "rules": [
+        {
+          "when": [
+            {
+              "text": "dersom det er gjennomført reparasjoner eller større endringer, eller skipet bytter rederi eller klasseselskap.",
+              "proof": "passasjer2025-5"
+            }
+          ],
+          "then": [
+            {
+              "text": "skipet som hovedregel også skal gjennomgå kontroll",
+              "proof": "passasjer2025-5"
+            }
+          ],
+          "refs": [
+            {
+              "text": "§ 4",
+              "proof": "passasjer2025-5"
+            }
+          ]
+        },
+        {
+          "when": [
+            {
+              "text": "kriteriene i § 4 andre punktum",
+              "proof": "passasjer2025-5"
+            }
+          ],
+          "then": [
+            {
+              "text": "Sjøfartsdirektoratet kan gjøre unntak fra dette kravet",
+              "proof": "passasjer2025-5"
+            }
+          ],
+          "refs": [
+            {
+              "text": "§ 4 andre punktum",
+              "proof": "passasjer2025-5"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "semantic": {
+    "passasjer2025-1": [
+      [
+        "Ordlyd",
+        [
+          [
+            "reference",
+            "Reglene i direktiv 2017/2109 medførte endringer i direktiv 98/41/EF om registrering av personer som reiser med passasjerskip i EØS-området. Den 9. oktober 2023 fastsatte Sjøfartsdirektoratet endringer i forskrift 6. september 1999 nr. 1047 om opptelling og registrering av ombordværende på passasjerskip slik at denne er i samsvar med direktiv 2017/2109, se regelverksrundskriv RSR 6-20235. Ikrafttredelse av dette direktivet medfører dermed ingen regelverksendringer i norsk rett, men EØS-referansen i forskriften oppdateres.",
+            "passasjer2025-1"
+          ]
+        ]
+      ]
+    ],
+    "passasjer2025-2": [
+      [
+        "Ordlyd",
+        [
+          [
+            "subject",
+            "Den nye forskriften",
+            "passasjer2025-2"
+          ],
+          [
+            "scope",
+            "gjelder for norske rutegående roro-passasjerskip eller hurtiggående passasjerfartøy som går mellom Norge og tredjeland, samt norske fartøy med EU-klasse A som opererer innenriks.",
+            "passasjer2025-2"
+          ],
+          [
+            "reference",
+            "§ 1",
+            "passasjer2025-2"
+          ]
+        ]
+      ]
+    ],
+    "passasjer2025-3": [
+      [
+        "Ordlyd",
+        [
+          [
+            "connector",
+            "som",
+            "passasjer2025-3"
+          ],
+          [
+            "obligation",
+            "skal",
+            "passasjer2025-3"
+          ],
+          [
+            "subject",
+            "Det",
+            "passasjer2025-3"
+          ],
+          [
+            "obligation",
+            "skal gjennomføres en kontroll før skipet settes inn i rute, hvor skipet kontrolleres opp mot kravene og kontrollpunktene i vedlegg 1 og 2.",
+            "passasjer2025-3"
+          ],
+          [
+            "connector",
+            "dersom",
+            "passasjer2025-3"
+          ],
+          [
+            "reference",
+            "§ 2 tredje ledd",
+            "passasjer2025-3"
+          ]
+        ]
+      ]
+    ],
+    "passasjer2025-4": [
+      [
+        "Ordlyd",
+        [
+          [
+            "subject",
+            "Etter oppstart i ruten",
+            "passasjer2025-4"
+          ],
+          [
+            "obligation",
+            "skal det gjennomføres en årlig kontroll som verifiserer samsvar med kravene i vedlegg 2.",
+            "passasjer2025-4"
+          ],
+          [
+            "subject",
+            "I tillegg",
+            "passasjer2025-4"
+          ],
+          [
+            "obligation",
+            "skal det gjennomføres en kontroll mens skipet er underveis, hvor kravene i vedlegg 3 verifiseres.",
+            "passasjer2025-4"
+          ],
+          [
+            "subject",
+            "Kontroll mens skipet er underveis",
+            "passasjer2025-4"
+          ],
+          [
+            "obligation",
+            "skal skje mellom fire og åtte måneder etter både den første og den årlige kontrollen.",
+            "passasjer2025-4"
+          ]
+        ]
+      ]
+    ],
+    "passasjer2025-5": [
+      [
+        "Ordlyd",
+        [
+          [
+            "reference",
+            "§ 4",
+            "passasjer2025-5"
+          ],
+          [
+            "connector",
+            "som",
+            "passasjer2025-5"
+          ],
+          [
+            "obligation",
+            "skal",
+            "passasjer2025-5"
+          ],
+          [
+            "connector",
+            "dersom",
+            "passasjer2025-5"
+          ],
+          [
+            "connector",
+            "eller",
+            "passasjer2025-5"
+          ],
+          [
+            "connector",
+            "eller",
+            "passasjer2025-5"
+          ],
+          [
+            "connector",
+            "eller",
+            "passasjer2025-5"
+          ],
+          [
+            "reference",
+            "§ 4",
+            "passasjer2025-5"
+          ]
+        ]
+      ]
+    ]
+  }
+}

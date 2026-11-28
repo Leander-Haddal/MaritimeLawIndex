@@ -12,8 +12,8 @@ async function serve(req,res) {
   try{
     if(req.method!=='GET'&&req.method!=='HEAD'){res.writeHead(405,{Allow:'GET, HEAD'}).end();return;}
     const url=new URL(req.url,'http://127.0.0.1');
-    if(url.pathname==='/Vendanor'){res.writeHead(308,{Location:'/Vendanor/'+url.search}).end();return;}
-    const path=decodeURIComponent(url.pathname).replace(/^\/Vendanor\//,'/').replace(/^\/+/, '');
+    if(url.pathname==='/MaritimeLawIndex'){res.writeHead(308,{Location:'/MaritimeLawIndex/'+url.search}).end();return;}
+    const path=decodeURIComponent(url.pathname).replace(/^\/MaritimeLawIndex\//,'/').replace(/^\/+/, '');
     const file=resolve(site,path.endsWith('/')||!path?path+'index.html':path);
     if(!file.startsWith(site+sep)){res.writeHead(404).end();return;}
     const info=await stat(file);
@@ -25,4 +25,4 @@ async function serve(req,res) {
     const stream=handle.createReadStream();res.once('close',()=>stream.destroy());stream.on('error',()=>res.destroy());stream.pipe(res);
   }catch{if(!res.headersSent)res.writeHead(404);res.end();}
 }
-http.createServer(serve).listen(port,'127.0.0.1',()=>console.log('Maritime Law Index at http://127.0.0.1:'+port+'/Vendanor/'));
+http.createServer(serve).listen(port,'127.0.0.1',()=>console.log('Maritime Law Index at http://127.0.0.1:'+port+'/MaritimeLawIndex/'));

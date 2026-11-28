@@ -6,9 +6,11 @@
   <meta name="theme-color" content="#f5f6f3">
   <title>Search · Maritime Law Index</title>
   <link rel="stylesheet" href="css/browser.css">
+  <script defer src="js/source-catalog.js"></script>
   <script defer src="js/source-data.js"></script>
   <script defer src="js/collection.js"></script>
   <script defer src="js/browser-dom.js"></script>
+  <script defer src="js/search-index.js"></script>
   <script defer src="js/vessel-filters.js"></script>
   <script defer src="js/reader.js"></script>
   <script defer src="js/source-excerpt.js"></script>
@@ -17,11 +19,12 @@
   <script defer src="js/tag-search.js"></script>
   <script defer src="js/tag-drag.js"></script>
   <script defer src="js/section-index.js"></script>
-  <script defer src="js/provision-pages.js"></script>
+  <script defer src="js/result-cards.js"></script>
+  <script defer src="js/result-pages.js"></script>
   <script defer src="js/browser.js"></script>
 </head>
 <body>
-  <a class="skip" href="#provision-list">Skip to matching provisions</a>
+  <a class="skip" href="#provision-list">Skip to search results</a>
   <div id="workspace">
     <header class="workspace-head">
       <a class="wordmark" href="index.html">Maritime Law <em>Index</em></a>
@@ -36,8 +39,8 @@
       <div class="search-area">
         <form class="word-search" id="search-form" role="search" autocomplete="off">
           <span class="search-icon" aria-hidden="true"></span>
-          <label class="sr-only" for="query">Search provisions or find tags</label>
-          <input id="query" type="search" role="combobox" aria-autocomplete="list" aria-controls="tag-suggestions" aria-expanded="false" placeholder="Search provisions or tags, e.g. length, flag, bulkheads…">
+          <label class="sr-only" for="query">Search provisions, sources, or tags</label>
+          <input id="query" type="search" role="combobox" aria-autocomplete="list" aria-controls="tag-suggestions" aria-expanded="false" placeholder="Search text or tags, e.g. length, flag, bulkheads…">
           <kbd aria-hidden="true">/</kbd><button class="primary" type="submit">Search</button>
         </form>
         <div id="tag-suggestions" role="listbox" aria-label="Matching tags" hidden></div>
@@ -54,15 +57,20 @@
           <div class="filter-list" id="any-tags"></div>
         </section>
       </div>
+      <fieldset id="result-level" class="result-level">
+        <legend class="sr-only">Result level</legend>
+        <label><input class="sr-only" type="radio" name="result-level" value="provision" checked><span>Provisions</span></label>
+        <label><input class="sr-only" type="radio" name="result-level" value="source" id="result-by-source"><span>Sources</span></label>
+      </fieldset>
       <div id="search-status" role="status" class="sr-only"></div>
       <div class="columns" id="search-columns" data-view="results">
         <nav id="outline" aria-labelledby="outline-title">
-          <h2 id="outline-title"><span class="index-symbol" aria-hidden="true"></span>Section index</h2>
+          <h2 id="outline-title"><span class="index-symbol" aria-hidden="true"></span><span id="outline-title-label">Section index</span></h2>
           <div id="index-tree"></div>
         </nav>
         <section class="results" id="provision-list" aria-label="Matching provisions" tabindex="-1">
           <div id="results"></div>
-          <nav id="result-pagination" aria-label="Provision pages" hidden>
+          <nav id="result-pagination" aria-label="Result pages" hidden>
             <button type="button" class="quiet" id="previous-page" aria-controls="results">Previous page</button>
             <span class="page-summary"><span id="page-position"></span><span id="count"></span></span>
             <button type="button" class="quiet" id="next-page" aria-controls="results">Next page</button>
@@ -81,6 +89,6 @@
     <div id="reader-body"></div>
     <div class="reader-footer"><a id="local-pdf" target="_blank" rel="noopener">Open PDF in a new tab</a><a id="publisher" target="_blank" rel="noopener">Publisher original</a></div>
   </dialog>
-  <noscript>Enable JavaScript to search provisions and view their evidence. <a href="pdf/2025-12-16-2652.pdf">Open the original cargo regulation</a>.</noscript>
+  <noscript>Enable JavaScript to search provisions and view their evidence..</noscript>
 </body>
 </html>

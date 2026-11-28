@@ -1,5 +1,7 @@
+const libraryRules = sourceCatalog.logic;
+
 function renderLogicMap(record, evidenceLink) {
-  const map = libraryRules[record.passage];
+  const map = libraryRules[record.doc]?.[record.passage];
   if (!map) return element('p', 'analysis-note', 'Logic mapping pending.');
   const body = element('div', 'logic-map');
 
@@ -31,6 +33,7 @@ function renderLogicMap(record, evidenceLink) {
     const block = element('div', 'rule-block');
     if (classification) block.append(element('h4', 'classification-title', 'Classification rule'));
     rule.when.forEach((item, i) => condition(block, item, i ? 1 : 0, i ? 'AND' : 'IF'));
+    (rule.unless || []).forEach((item, i) => condition(block, item, i ? 1 : 0, i ? 'AND' : 'UNLESS'));
     const operator = rule.thenNot ? 'THEN NOT' : 'THEN';
     const outcomes = rule.thenNot || rule.then;
     if (classification && outcomes.length === 1) {
@@ -40,7 +43,7 @@ function renderLogicMap(record, evidenceLink) {
       outcomes.forEach((item, i) => line(block, 1, i ? 'AND' : '', phrase(item)));
     }
     for (const ref of rule.refs || []) line(block, 1, 'REF', phrase(ref));
-    if (!classification) {
+    if (!classification && rule.when.length) {
       line(block, 0, 'ELSE');
       line(block, 1, '', map.rules.length === 1 ? 'Provision not triggered' : 'This branch is not triggered');
     }

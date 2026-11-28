@@ -1,0 +1,469 @@
+{
+  "document": {
+    "libraryRegion": "EU",
+    "jurisdiction": "NO",
+    "id": "RSR 07-2025",
+    "title": "Endring av Sjøfartsdirektoratets forskrifter for å innføre kjønnsnøytrale benevnelser",
+    "short": "Kjønnsnøytrale benevnelser",
+    "authority": "Sjøfartsdirektoratet",
+    "category": "Regelverksrundskriv",
+    "edition": "Regelverksrundskriv · RSR 07-2025",
+    "year": 2025,
+    "language": "nb",
+    "filename": "endring-av-sjofartsdirektoratets-forskrifter-for-a-innfore-kjonnsnoytrale-benevnelser---rsr-07-2025.pdf",
+    "publisher": "https://www.sdir.no/contentassets/6b93a0bfbdd54d3cb480781e0ee431a3/endring-av-sjofartsdirektoratets-forskrifter-for-a-innfore-kjonnsnoytrale-benevnelser---rsr-07-2025.pdf",
+    "publisherName": "Sjøfartsdirektoratet",
+    "sha256": "c3ad2519332907a6ea33a497ed5eb4d93424b4e8fe2f0d6ea5593c23b34427c2",
+    "pages": 12,
+    "officialTitle": "Endring av Sjøfartsdirektoratets forskrifter for å innføre kjønnsnøytrale benevnelser",
+    "country": "Norway"
+  },
+  "passages": {
+    "kjonn-1": {
+      "doc": "kjonn",
+      "page": 2,
+      "citation": "II Nærmere om endringene",
+      "text": "Sjøfartsdirektoratet har for det første fjernet bruk av personlige pronomen som peker på det mannlige kjønn, nærmere bestemt «han» og «ham». Disse ordene er erstattet med kjønnsnøytrale alternativer.",
+      "size": [
+        612,
+        792
+      ],
+      "boxes": [
+        [
+          87.36,
+          367.15,
+          512.93,
+          380.24
+        ],
+        [
+          87.36,
+          380.95,
+          469.38,
+          394.04
+        ],
+        [
+          87.36,
+          394.69,
+          214.87,
+          407.78
+        ]
+      ]
+    },
+    "kjonn-2": {
+      "doc": "kjonn",
+      "page": 3,
+      "citation": "Overstyrmann",
+      "text": "Stillingstittelen «overstyrmann» er endret til «dekkssjef» i Sjøfartsdirektoratet sine forskrifter.",
+      "size": [
+        612,
+        792
+      ],
+      "boxes": [
+        [
+          87.36,
+          201.73,
+          518.55,
+          214.83
+        ]
+      ]
+    },
+    "kjonn-3": {
+      "doc": "kjonn",
+      "page": 4,
+      "citation": "Motormann",
+      "text": "Ordet «motormann» er endret til «skipsmotormekaniker» i forskrift om kvalifikasjoner mv. for sjøfolk6.",
+      "size": [
+        612,
+        792
+      ],
+      "boxes": [
+        [
+          87.36,
+          119.05,
+          519.62,
+          132.15
+        ],
+        [
+          87.36,
+          132.67,
+          528.08,
+          145.95
+        ]
+      ]
+    },
+    "kjonn-4": {
+      "doc": "kjonn",
+      "page": 4,
+      "citation": "Besiktelsesmann",
+      "text": "Ordet «besiktelsesmann» er endret til «inspektør» i Sjøfartsdirektoratets forskrifter. Det nye begrepet er like dekkende, og mer i tråd med gjeldende språkbruk. Begrepet er definert i forskrift om fiskefartøy under 15 m7 vedlegg 5 punkt 2 siste punktum, som har følgende ordlyd etter endringen: «Inspektør: Inspektør fra Sjøfartsdirektoratet eller en annen person oppnevnt på vegne av Sjøfartsdirektoratet».",
+      "size": [
+        612,
+        792
+      ],
+      "boxes": [
+        [
+          87.36,
+          215.53,
+          511.19,
+          228.63
+        ],
+        [
+          87.36,
+          229.27,
+          494.69,
+          242.37
+        ],
+        [
+          87.36,
+          242.89,
+          521.23,
+          256.17
+        ],
+        [
+          87.36,
+          256.87,
+          162.47,
+          269.97
+        ],
+        [
+          120.72,
+          284.47,
+          530.51,
+          297.57
+        ],
+        [
+          120.72,
+          298.21,
+          219.39,
+          311.31
+        ]
+      ]
+    },
+    "kjonn-5": {
+      "doc": "kjonn",
+      "page": 7,
+      "citation": "Dødmannsknapp",
+      "text": "Ordet «dødmannsknapp» er endret til «nødstoppmekanisme» i 12-pax forskriften25 § 9 og forskrift om redningsredskaper på skip26 §§ 5a og 9a. I de to forskriftene viser begrepet til mekanismen som stopper fremdriften på skipet, dersom fører faller over bord eller skipet kantrer. 12-pax forskriften § 9 tredje ledd første punktum lyder som eksempel slik etter endringen: «Fartøy som bare har utendørs styreposisjon skal ha nødstoppmekanisme som stopper fremdriftsmaskineriet dersom føreren av fartøyet faller over bord».",
+      "size": [
+        612,
+        792
+      ],
+      "boxes": [
+        [
+          87.36,
+          311.83,
+          500.14,
+          325.11
+        ],
+        [
+          87.36,
+          325.57,
+          497.79,
+          338.85
+        ],
+        [
+          87.36,
+          339.55,
+          497.88,
+          352.65
+        ],
+        [
+          87.36,
+          353.29,
+          488.31,
+          366.39
+        ],
+        [
+          87.36,
+          367.15,
+          137.19,
+          380.25
+        ],
+        [
+          120.72,
+          394.69,
+          516.8,
+          407.79
+        ],
+        [
+          120.72,
+          408.49,
+          427.36,
+          421.59
+        ]
+      ]
+    }
+  },
+  "provisions": [
+    {
+      "id": "kjonn-1",
+      "doc": "kjonn",
+      "section": 1,
+      "paragraph": 1,
+      "cite": "II Nærmere om endringene",
+      "title": "Kjønnsnøytrale personlige pronomen",
+      "topic": "Regulatory terminology",
+      "passage": "kjonn-1",
+      "tags": [
+        {
+          "concept": "terminology",
+          "label": "Regulatory terminology",
+          "role": "Reference",
+          "proofs": [
+            "kjonn-1"
+          ]
+        },
+        {
+          "concept": "amendment",
+          "label": "Regulatory amendment",
+          "role": "Reference",
+          "proofs": [
+            "kjonn-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kjonn-2",
+      "doc": "kjonn",
+      "section": 2,
+      "paragraph": 1,
+      "cite": "Overstyrmann",
+      "title": "Overstyrmann endret til dekkssjef",
+      "topic": "Regulatory terminology",
+      "passage": "kjonn-2",
+      "tags": [
+        {
+          "concept": "terminology",
+          "label": "Regulatory terminology",
+          "role": "Reference",
+          "proofs": [
+            "kjonn-2"
+          ]
+        },
+        {
+          "concept": "amendment",
+          "label": "Regulatory amendment",
+          "role": "Reference",
+          "proofs": [
+            "kjonn-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kjonn-3",
+      "doc": "kjonn",
+      "section": 3,
+      "paragraph": 1,
+      "cite": "Motormann",
+      "title": "Motormann endret til skipsmotormekaniker",
+      "topic": "Regulatory terminology",
+      "passage": "kjonn-3",
+      "tags": [
+        {
+          "concept": "terminology",
+          "label": "Regulatory terminology",
+          "role": "Reference",
+          "proofs": [
+            "kjonn-3"
+          ]
+        },
+        {
+          "concept": "amendment",
+          "label": "Regulatory amendment",
+          "role": "Reference",
+          "proofs": [
+            "kjonn-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kjonn-4",
+      "doc": "kjonn",
+      "section": 4,
+      "paragraph": 1,
+      "cite": "Besiktelsesmann",
+      "title": "Endret tittel og definisjon av inspektør",
+      "topic": "Regulatory terminology",
+      "passage": "kjonn-4",
+      "tags": [
+        {
+          "concept": "terminology",
+          "label": "Regulatory terminology",
+          "role": "Definition",
+          "proofs": [
+            "kjonn-4"
+          ]
+        },
+        {
+          "concept": "amendment",
+          "label": "Regulatory amendment",
+          "role": "Reference",
+          "proofs": [
+            "kjonn-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kjonn-5",
+      "doc": "kjonn",
+      "section": 5,
+      "paragraph": 1,
+      "cite": "Dødmannsknapp",
+      "title": "Nødstoppmekanisme i to forskrifter",
+      "topic": "Regulatory terminology",
+      "passage": "kjonn-5",
+      "tags": [
+        {
+          "concept": "terminology",
+          "label": "Regulatory terminology",
+          "role": "Reference",
+          "proofs": [
+            "kjonn-5"
+          ]
+        },
+        {
+          "concept": "amendment",
+          "label": "Regulatory amendment",
+          "role": "Reference",
+          "proofs": [
+            "kjonn-5"
+          ]
+        }
+      ]
+    }
+  ],
+  "logic": {
+    "kjonn-1": {
+      "rules": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "Sjøfartsdirektoratet har for det første fjernet bruk av personlige pronomen som peker på det mannlige kjønn, nærmere bestemt «han» og «ham». Disse ordene er erstattet med kjønnsnøytrale alternativer.",
+              "proof": "kjonn-1"
+            }
+          ]
+        }
+      ]
+    },
+    "kjonn-2": {
+      "rules": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "Stillingstittelen «overstyrmann» er endret til «dekkssjef» i Sjøfartsdirektoratet sine forskrifter.",
+              "proof": "kjonn-2"
+            }
+          ]
+        }
+      ]
+    },
+    "kjonn-3": {
+      "rules": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "Ordet «motormann» er endret til «skipsmotormekaniker» i forskrift om kvalifikasjoner mv. for sjøfolk6.",
+              "proof": "kjonn-3"
+            }
+          ]
+        }
+      ]
+    },
+    "kjonn-4": {
+      "rules": [],
+      "classifications": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "Ordet «besiktelsesmann» er endret til «inspektør» i Sjøfartsdirektoratets forskrifter. Det nye begrepet er like dekkende, og mer i tråd med gjeldende språkbruk. Begrepet er definert i forskrift om fiskefartøy under 15 m7 vedlegg 5 punkt 2 siste punktum, som har følgende ordlyd etter endringen: «Inspektør: Inspektør fra Sjøfartsdirektoratet eller en annen person oppnevnt på vegne av Sjøfartsdirektoratet».",
+              "proof": "kjonn-4"
+            }
+          ]
+        }
+      ]
+    },
+    "kjonn-5": {
+      "rules": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "Ordet «dødmannsknapp» er endret til «nødstoppmekanisme» i 12-pax forskriften25 § 9 og forskrift om redningsredskaper på skip26 §§ 5a og 9a. I de to forskriftene viser begrepet til mekanismen som stopper fremdriften på skipet, dersom fører faller over bord eller skipet kantrer. 12-pax forskriften § 9 tredje ledd første punktum lyder som eksempel slik etter endringen: «Fartøy som bare har utendørs styreposisjon skal ha nødstoppmekanisme som stopper fremdriftsmaskineriet dersom føreren av fartøyet faller over bord».",
+              "proof": "kjonn-5"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "semantic": {
+    "kjonn-1": [
+      [
+        "Ordlyd",
+        [
+          [
+            "reference",
+            "Sjøfartsdirektoratet har for det første fjernet bruk av personlige pronomen som peker på det mannlige kjønn, nærmere bestemt «han» og «ham». Disse ordene er erstattet med kjønnsnøytrale alternativer.",
+            "kjonn-1"
+          ]
+        ]
+      ]
+    ],
+    "kjonn-2": [
+      [
+        "Ordlyd",
+        [
+          [
+            "reference",
+            "Stillingstittelen «overstyrmann» er endret til «dekkssjef» i Sjøfartsdirektoratet sine forskrifter.",
+            "kjonn-2"
+          ]
+        ]
+      ]
+    ],
+    "kjonn-3": [
+      [
+        "Ordlyd",
+        [
+          [
+            "reference",
+            "Ordet «motormann» er endret til «skipsmotormekaniker» i forskrift om kvalifikasjoner mv. for sjøfolk6.",
+            "kjonn-3"
+          ]
+        ]
+      ]
+    ],
+    "kjonn-4": [
+      [
+        "Ordlyd",
+        [
+          [
+            "definition",
+            "Ordet «besiktelsesmann» er endret til «inspektør» i Sjøfartsdirektoratets forskrifter. Det nye begrepet er like dekkende, og mer i tråd med gjeldende språkbruk. Begrepet er definert i forskrift om fiskefartøy under 15 m7 vedlegg 5 punkt 2 siste punktum, som har følgende ordlyd etter endringen: «Inspektør: Inspektør fra Sjøfartsdirektoratet eller en annen person oppnevnt på vegne av Sjøfartsdirektoratet».",
+            "kjonn-4"
+          ]
+        ]
+      ]
+    ],
+    "kjonn-5": [
+      [
+        "Ordlyd",
+        [
+          [
+            "reference",
+            "Ordet «dødmannsknapp» er endret til «nødstoppmekanisme» i 12-pax forskriften25 § 9 og forskrift om redningsredskaper på skip26 §§ 5a og 9a. I de to forskriftene viser begrepet til mekanismen som stopper fremdriften på skipet, dersom fører faller over bord eller skipet kantrer. 12-pax forskriften § 9 tredje ledd første punktum lyder som eksempel slik etter endringen: «Fartøy som bare har utendørs styreposisjon skal ha nødstoppmekanisme som stopper fremdriftsmaskineriet dersom føreren av fartøyet faller over bord».",
+            "kjonn-5"
+          ]
+        ]
+      ]
+    ]
+  }
+}

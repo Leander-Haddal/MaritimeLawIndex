@@ -9,10 +9,10 @@ function createSectionIndex(onNavigate) {
     const next=links.get(recordId);
     if (next===active) return;
     active?.removeAttribute('aria-current');
-    active?.closest('.outline-group').classList.remove('active');
+    active?.closest('.outline-group')?.classList.remove('active');
     active=next;
     active?.setAttribute('aria-current','location');
-    active?.closest('.outline-group').classList.add('active');
+    active?.closest('.outline-group')?.classList.add('active');
   }
 
   function jump(record) {
@@ -37,32 +37,48 @@ function createSectionIndex(onNavigate) {
   window.addEventListener('scroll',()=>{
     if (!queued) {queued=true;requestAnimationFrame(syncScroll);}
   },{passive:true});
-  function rebuild(pages) {
+  function resultLink(record, cite, title) {
+    const link=button('','outline-link',()=>jump(record));
+    link.append(element('span','outline-cite',cite),element('span','',title));
+    link.setAttribute('aria-controls','results');
+    links.set(record.id,link);
+    return link;
+  }
+
+  function appendProvisionLinks(page, rows) {
+    let previousGroup,previousDoc,section;
+    for (const {record,group} of rows) {
+      if (group!==previousGroup) {
+        section=element('details','outline-group');
+        const heading=element('summary','outline-heading',group.label);
+        heading.append(element('span','outline-count',group.size));
+        section.append(heading);page.append(section);
+        previousGroup=group;previousDoc=null;
+      }
+      if (record.doc!==previousDoc) {
+        section.append(button(sourceDocuments[record.doc].short,'outline-source',()=>jump(record)));
+        previousDoc=record.doc;
+      }
+      section.append(resultLink(record,record.cite,record.title));
+    }
+  }
+
+  function rebuild(pages, sources) {
     tree.replaceChildren();links.clear();active=null;
     for (const [index,rows] of pages.entries()) {
       const page=element('div','outline-page');
       if (pages.length>1) page.append(element('h3','outline-page-label','Page '+(index+1)));
-      let previousGroup,previousDoc,section;
-      for (const {record,group} of rows) {
-        if (group!==previousGroup) {
-          section=element('details','outline-group');
-          const heading=element('summary','outline-heading',group.label);
-          heading.append(element('span','outline-count',group.size));
-          section.append(heading);page.append(section);
-          previousGroup=group;previousDoc=null;
+      if (sources) {
+        for (const {record} of rows) {
+          const doc=sourceDocuments[record.doc];
+          page.append(resultLink(record,doc.id,doc.title));
         }
-        if (record.doc!==previousDoc) {
-          section.append(button(sourceDocuments[record.doc].short,'outline-source',()=>jump(record)));
-          previousDoc=record.doc;
-        }
-        const link=button('','outline-link',()=>jump(record));
-        link.append(element('span','outline-cite',record.cite),element('span','',record.title));
-        link.setAttribute('aria-controls','results');
-        section.append(link);links.set(record.id,link);
+      } else {
+        appendProvisionLinks(page,rows);
       }
       tree.append(page);
     }
-    if (!pages.length) tree.append(element('p','index-empty','No matching sections.'));
+    if (!pages.length) tree.append(element('p','index-empty',sources?'No matching sources.':'No matching sections.'));
   }
   return {rebuild,markCurrent};
 }

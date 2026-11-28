@@ -1,0 +1,526 @@
+{
+  "document": {
+    "libraryRegion": "EU",
+    "jurisdiction": "NO",
+    "id": "RSV 08-2026",
+    "title": "Aksept av tjenesteleverandører som utfører vedlikehold av liv- og redningsbåter",
+    "short": "Tjenesteleverandører for redningsbåter",
+    "authority": "Sjøfartsdirektoratet",
+    "category": "Veiledningsrundskriv",
+    "edition": "RSV 08-2026 · 23. februar 2026",
+    "year": 2026,
+    "language": "nb",
+    "filename": "rsv-08-2026.pdf",
+    "publisher": "https://www.sdir.no/contentassets/c4345031b0dd43fcb5c9c35c76db8b3c/rsv-08-2026.pdf",
+    "publisherName": "Sjøfartsdirektoratet",
+    "sha256": "6ac377be37abe8c5e75041f157f04051ec8409147efc864be095331f3c930e8b",
+    "pages": 3,
+    "tagEvidence": {
+      "authority": "redningsbater-issuer"
+    },
+    "officialTitle": "AKSEPT AV TJENESTELEVERANDØRER SOM UTFØRER VEDLIKEHOLD, INNGÅENDE UNDERSØKELSER, DRIFTSPRØVING MM. AV LIV- OG REDNINGSBÅTER, UTSETTINGSARRANGEMENTER OG UTLØSERMEKANISMER",
+    "country": "Norway"
+  },
+  "passages": {
+    "redningsbater-issuer": {
+      "doc": "redningsbater",
+      "page": 1,
+      "citation": "RSV 08-2026",
+      "text": "Sjøfartsdirektoratets rundskriv består av 2 serier, serie R: Forskrifter, lover og konvensjoner, og serie V: Veiledninger og fortolkninger.",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          68.64,
+          794.44,
+          566.12,
+          803.77
+        ]
+      ]
+    },
+    "redningsbater-1": {
+      "doc": "redningsbater",
+      "page": 1,
+      "citation": "1 Målgruppen for rundskrivet",
+      "text": "Målgruppen for dette rundskrivet er leverandører som tilbyr vedlikehold, inngående undersøkelser, driftsprøving, overhaling og reparasjon av liv- og redningsbåter, utsettingsarrangementer og utløsermekanismer.",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          86.52,
+          659.28,
+          497.13,
+          673.2
+        ],
+        [
+          86.52,
+          673.92,
+          471,
+          687.84
+        ],
+        [
+          86.52,
+          688.56,
+          524.75,
+          702.48
+        ],
+        [
+          86.52,
+          703.2,
+          326.26,
+          717.12
+        ]
+      ]
+    },
+    "redningsbater-2": {
+      "doc": "redningsbater",
+      "page": 2,
+      "citation": "3 Sertifisering av personell",
+      "text": "Aktiviteter som kreves etter resolusjon MSC.402(96) nr. 6.2 (Annual thorough examination and operational test) og 6.3 (Five-year thorough examination, ovehaul and overload operational tests) skal utføres av personell som er sertifisert enten av 3.1. produsenten av redningsredskapene og tilhørende utstyr, eller 3.2. en godkjent tjenesteleverandør.1",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          86.52,
+          563.64,
+          527.81,
+          577.56
+        ],
+        [
+          86.52,
+          578.4,
+          495.78,
+          592.32
+        ],
+        [
+          86.52,
+          593.04,
+          424.94,
+          606.96
+        ],
+        [
+          64.8,
+          607.68,
+          394.79,
+          621.6
+        ],
+        [
+          64.8,
+          622.12,
+          250.44,
+          636.24
+        ]
+      ]
+    },
+    "redningsbater-3": {
+      "doc": "redningsbater",
+      "page": 2,
+      "citation": "4.1 Godkjenning av tjenesteleverandører",
+      "text": "4.1. En tjenesteleverandør som gjennom en demonstrasjon kan vise at den oppfyller kravene i resolusjon MSC.402(96) nr. 7.1, kan godkjennes av en sjøfartsadministrasjon (flaggstat). En flaggstat kan akseptere tjenesteleverandører som er godkjent av andre flaggstater eller av sine anerkjente klasseselskap, iht. MSC.402(96) nr. 7.4.3.",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          64.8,
+          666.24,
+          523.78,
+          680.16
+        ],
+        [
+          86.52,
+          680.88,
+          513.74,
+          694.8
+        ],
+        [
+          86.52,
+          710.16,
+          526.78,
+          724.08
+        ],
+        [
+          86.52,
+          724.8,
+          377.18,
+          738.72
+        ]
+      ]
+    },
+    "redningsbater-4": {
+      "doc": "redningsbater",
+      "page": 3,
+      "citation": "4.2 Godkjenning av tjenesteleverandører",
+      "text": "4.2. Rederiet kan bruke en tjenesteleverandør som er godkjent enten av 4.2.1. ett av Sjøfartsdirektoratets anerkjente klasseselskap, som er • American Bureau of Shipping (ABS), • Bureau Veritas (BV), • Nippon Kaiji Kyokai (ClassNK), • DNV AS, • Lloyd’s Register of Shipping (LR), • RINA S.p.A (RINA), eller 4.2.2. flaggstater som finnes på Paris MOUs “White list”, slik denne oversikten til enhver tid er publisert av sekretariatet til Paris MOU.",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          64.8,
+          111.84,
+          417.15,
+          125.76
+        ],
+        [
+          101.16,
+          126.6,
+          432.46,
+          140.52
+        ],
+        [
+          147,
+          141.84,
+          338.64,
+          155.76
+        ],
+        [
+          147,
+          157.08,
+          263.28,
+          171
+        ],
+        [
+          147,
+          172.32,
+          309.72,
+          186.24
+        ],
+        [
+          147,
+          187.68,
+          205.2,
+          201.6
+        ],
+        [
+          147,
+          202.92,
+          322.92,
+          216.84
+        ],
+        [
+          147,
+          218.28,
+          278.39,
+          232.2
+        ],
+        [
+          101.16,
+          246.36,
+          538.3,
+          260.28
+        ],
+        [
+          126.36,
+          261,
+          347.9,
+          274.92
+        ]
+      ]
+    },
+    "redningsbater-5": {
+      "doc": "redningsbater",
+      "page": 3,
+      "citation": "5 Framgangsmåte",
+      "text": "Tjenesteleverandører som ønsker å bli godkjent i Norge iht. resolusjon MSC.402(96), kan kontakte ett av de anerkjente klasseselskapene nevnt ovenfor.",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          86.52,
+          364.68,
+          517.97,
+          378.6
+        ],
+        [
+          86.52,
+          379.32,
+          391.7,
+          393.24
+        ]
+      ]
+    }
+  },
+  "provisions": [
+    {
+      "id": "redningsbater-1",
+      "doc": "redningsbater",
+      "section": 1,
+      "paragraph": 1,
+      "cite": "1 Målgruppen for rundskrivet",
+      "title": "Leverandører som omfattes av veiledningen",
+      "topic": "Lifeboat servicing",
+      "passage": "redningsbater-1",
+      "tags": [
+        {
+          "concept": "lifeboatService",
+          "label": "Lifeboat servicing",
+          "role": "Scope",
+          "proofs": [
+            "redningsbater-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "redningsbater-2",
+      "doc": "redningsbater",
+      "section": 2,
+      "paragraph": 1,
+      "cite": "3 Sertifisering av personell",
+      "title": "Sertifisering for årlige og femårlige aktiviteter",
+      "topic": "Lifeboat servicing",
+      "passage": "redningsbater-2",
+      "tags": [
+        {
+          "concept": "lifeboatService",
+          "label": "Lifeboat servicing",
+          "role": "Requirement",
+          "proofs": [
+            "redningsbater-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "redningsbater-3",
+      "doc": "redningsbater",
+      "section": 3,
+      "paragraph": 1,
+      "cite": "4.1 Godkjenning av tjenesteleverandører",
+      "title": "Godkjenning og aksept fra flaggstaten",
+      "topic": "Lifeboat servicing",
+      "passage": "redningsbater-3",
+      "tags": [
+        {
+          "concept": "lifeboatService",
+          "label": "Lifeboat servicing",
+          "role": "Requirement",
+          "proofs": [
+            "redningsbater-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "redningsbater-4",
+      "doc": "redningsbater",
+      "section": 4,
+      "paragraph": 1,
+      "cite": "4.2 Godkjenning av tjenesteleverandører",
+      "title": "Hvem rederiet kan bruke som tjenesteleverandør",
+      "topic": "Lifeboat servicing",
+      "passage": "redningsbater-4",
+      "tags": [
+        {
+          "concept": "lifeboatService",
+          "label": "Lifeboat servicing",
+          "role": "Scope",
+          "proofs": [
+            "redningsbater-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "redningsbater-5",
+      "doc": "redningsbater",
+      "section": 5,
+      "paragraph": 1,
+      "cite": "5 Framgangsmåte",
+      "title": "Kontakt for godkjenning av tjenesteleverandør",
+      "topic": "Lifeboat servicing",
+      "passage": "redningsbater-5",
+      "tags": [
+        {
+          "concept": "lifeboatService",
+          "label": "Lifeboat servicing",
+          "role": "Requirement",
+          "proofs": [
+            "redningsbater-5"
+          ]
+        }
+      ]
+    }
+  ],
+  "logic": {
+    "redningsbater-1": {
+      "rules": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "Målgruppen for dette rundskrivet er leverandører som tilbyr vedlikehold, inngående undersøkelser, driftsprøving, overhaling og reparasjon av liv- og redningsbåter, utsettingsarrangementer og utløsermekanismer.",
+              "proof": "redningsbater-1"
+            }
+          ]
+        }
+      ]
+    },
+    "redningsbater-2": {
+      "rules": [
+        {
+          "when": [
+            {
+              "text": "Aktiviteter som kreves etter resolusjon MSC.402(96) nr. 6.2 (Annual thorough examination and operational test) og 6.3 (Five-year thorough examination, ovehaul and overload operational tests)",
+              "proof": "redningsbater-2"
+            }
+          ],
+          "then": [
+            {
+              "text": "skal utføres av personell som er sertifisert enten av 3.1. produsenten av redningsredskapene og tilhørende utstyr, eller 3.2. en godkjent tjenesteleverandør.1",
+              "proof": "redningsbater-2"
+            }
+          ]
+        }
+      ]
+    },
+    "redningsbater-3": {
+      "rules": [
+        {
+          "when": [
+            {
+              "text": "En tjenesteleverandør som gjennom en demonstrasjon kan vise at den oppfyller kravene i resolusjon MSC.402(96) nr. 7.1,",
+              "proof": "redningsbater-3"
+            }
+          ],
+          "then": [
+            {
+              "text": "kan godkjennes av en sjøfartsadministrasjon (flaggstat).",
+              "proof": "redningsbater-3"
+            }
+          ],
+          "refs": [
+            {
+              "text": "MSC.402(96) nr. 7.1",
+              "proof": "redningsbater-3"
+            }
+          ]
+        },
+        {
+          "when": [
+            {
+              "text": "godkjent av andre flaggstater eller av sine anerkjente klasseselskap,",
+              "proof": "redningsbater-3"
+            }
+          ],
+          "then": [
+            {
+              "text": "En flaggstat kan akseptere tjenesteleverandører",
+              "proof": "redningsbater-3"
+            }
+          ],
+          "refs": [
+            {
+              "text": "MSC.402(96) nr. 7.4.3.",
+              "proof": "redningsbater-3"
+            }
+          ]
+        }
+      ]
+    },
+    "redningsbater-4": {
+      "rules": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "4.2. Rederiet kan bruke en tjenesteleverandør som er godkjent enten av 4.2.1. ett av Sjøfartsdirektoratets anerkjente klasseselskap, som er • American Bureau of Shipping (ABS), • Bureau Veritas (BV), • Nippon Kaiji Kyokai (ClassNK), • DNV AS, • Lloyd’s Register of Shipping (LR), • RINA S.p.A (RINA), eller 4.2.2. flaggstater som finnes på Paris MOUs “White list”, slik denne oversikten til enhver tid er publisert av sekretariatet til Paris MOU.",
+              "proof": "redningsbater-4"
+            }
+          ]
+        }
+      ]
+    },
+    "redningsbater-5": {
+      "rules": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "Tjenesteleverandører som ønsker å bli godkjent i Norge iht. resolusjon MSC.402(96), kan kontakte ett av de anerkjente klasseselskapene nevnt ovenfor.",
+              "proof": "redningsbater-5"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "semantic": {
+    "redningsbater-1": [
+      [
+        "Ordlyd",
+        [
+          [
+            "scope",
+            "Målgruppen for dette rundskrivet er leverandører som tilbyr vedlikehold, inngående undersøkelser, driftsprøving, overhaling og reparasjon av liv- og redningsbåter, utsettingsarrangementer og utløsermekanismer.",
+            "redningsbater-1"
+          ]
+        ]
+      ]
+    ],
+    "redningsbater-2": [
+      [
+        "Vilkår og følge",
+        [
+          [
+            "criterion",
+            "Aktiviteter som kreves etter resolusjon MSC.402(96) nr. 6.2 (Annual thorough examination and operational test) og 6.3 (Five-year thorough examination, ovehaul and overload operational tests)",
+            "redningsbater-2"
+          ],
+          [
+            "obligation",
+            "skal utføres av personell som er sertifisert enten av 3.1. produsenten av redningsredskapene og tilhørende utstyr, eller 3.2. en godkjent tjenesteleverandør.1",
+            "redningsbater-2"
+          ]
+        ]
+      ]
+    ],
+    "redningsbater-3": [
+      [
+        "Ordlyd",
+        [
+          [
+            "obligation",
+            "4.1. En tjenesteleverandør som gjennom en demonstrasjon kan vise at den oppfyller kravene i resolusjon MSC.402(96) nr. 7.1, kan godkjennes av en sjøfartsadministrasjon (flaggstat). En flaggstat kan akseptere tjenesteleverandører som er godkjent av andre flaggstater eller av sine anerkjente klasseselskap, iht. MSC.402(96) nr. 7.4.3.",
+            "redningsbater-3"
+          ]
+        ]
+      ]
+    ],
+    "redningsbater-4": [
+      [
+        "Ordlyd",
+        [
+          [
+            "scope",
+            "4.2. Rederiet kan bruke en tjenesteleverandør som er godkjent enten av 4.2.1. ett av Sjøfartsdirektoratets anerkjente klasseselskap, som er • American Bureau of Shipping (ABS), • Bureau Veritas (BV), • Nippon Kaiji Kyokai (ClassNK), • DNV AS, • Lloyd’s Register of Shipping (LR), • RINA S.p.A (RINA), eller 4.2.2. flaggstater som finnes på Paris MOUs “White list”, slik denne oversikten til enhver tid er publisert av sekretariatet til Paris MOU.",
+            "redningsbater-4"
+          ]
+        ]
+      ]
+    ],
+    "redningsbater-5": [
+      [
+        "Ordlyd",
+        [
+          [
+            "obligation",
+            "Tjenesteleverandører som ønsker å bli godkjent i Norge iht. resolusjon MSC.402(96), kan kontakte ett av de anerkjente klasseselskapene nevnt ovenfor.",
+            "redningsbater-5"
+          ]
+        ]
+      ]
+    ]
+  }
+}

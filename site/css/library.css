@@ -21,10 +21,10 @@
 #library-tree { border-top: 1px solid var(--line); padding: .5rem .7rem .8rem; }
 .index-branch > summary { padding: .35rem .2rem; overflow-wrap: anywhere; line-height: 1.4; }
 .index-branch > summary:hover { color: var(--teal); }
-.index-authority > summary { font-size: .95rem; font-weight: 650; }
-.index-category > summary { font-size: .88rem; font-weight: 600; }
+.index-region > summary { font-size: .95rem; font-weight: 650; }
+.index-country > summary, .index-authority > summary, .index-category > summary { font-size: .88rem; font-weight: 600; }
 .index-title > summary { font-size: .86rem; }
-.index-children { margin-left: .38rem; padding-left: .55rem; border-left: 1px solid var(--line); }
+.index-children { margin-left: .3rem; padding-left: .4rem; border-left: 1px solid var(--line); }
 .library-entry {
   display: flex;
   flex-wrap: wrap;
@@ -60,7 +60,9 @@
 .library-tabs button:hover, .library-tabs button[aria-selected=true] { color: var(--teal); }
 .library-tabs button[aria-selected=true] { border-color: var(--teal); font-weight: 650; }
 #library-panel { padding: clamp(1rem, 2.4vw, 2.5rem); }
+#library-panel[aria-labelledby="tab-pdf"] { padding-inline: clamp(.6rem, 1.15vw, 1.25rem); }
 .library-heading { padding-bottom: 1.25rem; margin-bottom: 1.45rem; border-bottom: 1px solid var(--line); }
+#library-panel[aria-labelledby="tab-pdf"] .library-heading { padding-bottom: .8rem; margin-bottom: .85rem; }
 .library-location { color: var(--muted); font: .82rem/1.4 var(--mono); margin-bottom: .65rem; }
 .library-heading h1 {
   max-width: 32em;
@@ -97,7 +99,7 @@
 .library-metadata dd { margin: .1rem 0 0; font-size: .9rem; overflow-wrap: anywhere; }
 .pdf-toolbar { padding-bottom: .75rem; font: .8rem/1.4 var(--mono); }
 .pdf-toolbar a { font-family: var(--sans); }
-.library-pdf iframe { display: block; width: 100%; height: 74vh; border: 1px solid var(--line); }
+.library-pdf iframe { display: block; width: 100%; height: 82dvh; border: 1px solid var(--line); }
 .word-total, .analysis-note { color: var(--muted); font-size: .8rem; }
 .analysis-evidence { min-width: 0; max-width: 60rem; margin-top: 1rem; }
 .analysis-evidence summary { cursor: pointer; color: var(--teal); font-size: .86rem; width: fit-content; }

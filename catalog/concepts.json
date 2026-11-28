@@ -1,0 +1,130 @@
+{
+  "issuer": {
+    "name": "Issuer",
+    "aliases": "issuing authority issued by issuer myndighet",
+    "type": "choice",
+    "sourceField": "authority"
+  },
+  "published": {
+    "name": "Publication date",
+    "aliases": "published publication date date of publication gazette kunngjort",
+    "type": "date",
+    "sourceField": "published"
+  },
+  "effectiveFrom": {
+    "name": "Effective from",
+    "aliases": "effective from start date commencement entry into force ikrafttredelse",
+    "type": "date",
+    "sourceField": "effective"
+  },
+  "length": {
+    "name": "Length",
+    "aliases": "length lenght overall regulatory length LOA L metres meter lengde største lengde lengderegler dimensions",
+    "type": "length"
+  },
+  "closed": {
+    "name": "Closed ship",
+    "aliases": "closed vessel lukket skip"
+  },
+  "bulkhead": {
+    "name": "Watertight bulkheads",
+    "aliases": "bulkhead subdivision watertight skott vanntette watertight subdivision"
+  },
+  "collision": {
+    "name": "Collision bulkhead",
+    "aliases": "collision bulkhead placement kollisjonsskott"
+  },
+  "flag": {
+    "name": "Flag state",
+    "aliases": "flag Norway Norwegian foreign utenlandske norske registration",
+    "type": "flag"
+  },
+  "cargo": {
+    "name": "Cargo ship",
+    "aliases": "cargo ship lasteskip vessel type"
+  },
+  "gt": {
+    "name": "Gross tonnage",
+    "aliases": "gross tonnage bruttotonnasje GT",
+    "type": "number",
+    "unit": "GT"
+  },
+  "passengers": {
+    "name": "Passengers",
+    "aliases": "passengers carrying capacity passasjerer",
+    "type": "number",
+    "unit": "passengers"
+  },
+  "waters": {
+    "name": "Norwegian waters",
+    "aliases": "visiting coastal territory port territorialfarvann Svalbard rivers lakes"
+  },
+  "contract": {
+    "name": "Build contract",
+    "aliases": "construction shipbuilding contract byggekontrakt",
+    "type": "date"
+  },
+  "delivery": {
+    "name": "Delivery date",
+    "aliases": "built construction delivered levert",
+    "type": "date"
+  },
+  "keel": {
+    "name": "Keel laying",
+    "aliases": "keel construction date kjølstrukket",
+    "type": "date"
+  },
+  "transfer": {
+    "name": "Offshore transfer",
+    "aliases": "renewable energy offshore exclusion transfers wind waves"
+  },
+  "amendment": {
+    "name": "Amendment",
+    "aliases": "amends reference changes"
+  },
+  "commencement": {
+    "name": "Entry into force",
+    "aliases": "effective year start date commencement ikrafttredelse",
+    "type": "year"
+  },
+  "incidentReporting": {
+    "name": "Accident reporting",
+    "aliases": "ulykke melding rapportering accident report"
+  },
+  "restTime": {
+    "name": "Seafarers’ rest time",
+    "aliases": "hviletid arbeidstid søvn rest time fatigue"
+  },
+  "conformity": {
+    "name": "Declaration of conformity",
+    "aliases": "samsvarserklæring skipsutstyr conformity declaration marine equipment"
+  },
+  "navigationCharts": {
+    "name": "Navigational charts",
+    "aliases": "sjøkart sjokart papirkart ENC ECDIS navigasjon charts"
+  },
+  "lifeboatService": {
+    "name": "Lifeboat servicing",
+    "aliases": "livbåt redningsbåt tjenesteleverandør driftsprøving vedlikehold"
+  },
+  "passengerInspection": {
+    "name": "Passenger ship inspections",
+    "aliases": "passasjerskip kontroll tilsyn vertsstatskontroll inspection roro"
+  },
+  "hullInspection": {
+    "name": "Hull bottom inspections",
+    "aliases": "bunntilsyn bunninspeksjon flytende lasteskip passasjerskip survey hull"
+  },
+  "terminology": {
+    "name": "Regulatory terminology",
+    "aliases": "begrep kjønnsnøytral stillingstittel ordlyd terminology amendment"
+  },
+  "towingTest": {
+    "name": "Towing test",
+    "aliases": "slepetest slepekraft slep bollard pull towing"
+  },
+  "noxEmissions": {
+    "name": "NOx Tier III",
+    "aliases": "NOx utslipp lavutslippsområde engines emissions Tier III"
+  }
+}

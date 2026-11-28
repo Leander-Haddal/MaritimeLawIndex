@@ -1,0 +1,300 @@
+{
+  "document": {
+    "libraryRegion": "EU",
+    "jurisdiction": "NO",
+    "id": "Veiledning hviletid",
+    "title": "Sjøfart og hviletid",
+    "short": "Sjøfart og hviletid",
+    "authority": "Sjøfartsdirektoratet",
+    "category": "Veiledninger",
+    "edition": "Veiledning · juni 2020",
+    "year": 2020,
+    "language": "nb",
+    "filename": "sjofart-og-hviletid-web.pdf",
+    "publisher": "https://www.sdir.no/contentassets/24462e278c7140dcbc1e0ae1ad6ac2c5/sjofart-og-hviletid-web.pdf",
+    "publisherName": "Sjøfartsdirektoratet",
+    "sha256": "6ccd23c69a8f059e260aef9a1e40ec4ccfa333bc4941ae3fb715ec647052f657",
+    "pages": 36,
+    "tagEvidence": {
+      "authority": "hviletid-issuer"
+    },
+    "officialTitle": "SJØFART OG HVILETID",
+    "country": "Norway"
+  },
+  "passages": {
+    "hviletid-issuer": {
+      "doc": "hviletid",
+      "page": 36,
+      "citation": "Veiledning hviletid",
+      "text": "Sjøfartsdirektoratet, juni 2020 - www.sdir.no",
+      "size": [
+        595.276,
+        841.89
+      ],
+      "boxes": [
+        [
+          36,
+          760.04,
+          180.03,
+          769.32
+        ]
+      ]
+    },
+    "hviletid-1": {
+      "doc": "hviletid",
+      "page": 5,
+      "citation": "Reglene – overordnet · Fastsettelse av bemanning",
+      "text": "Hvert enkelt skip skal ha sikkerhetsbemanning fastsatt av Sjøfartsdirektoratet, med bestemte stillingsbetegnelser og kvalifikasjonskrav mv. som er nødvendig for å ivareta skipets og de ombordværendes sikkerhet og hindre forurensning av det marine miljø.",
+      "size": [
+        595.276,
+        841.89
+      ],
+      "boxes": [
+        [
+          36,
+          254.44,
+          274.25,
+          266.04
+        ],
+        [
+          36,
+          267.44,
+          276.18,
+          279.04
+        ],
+        [
+          36,
+          280.44,
+          286.97,
+          292.04
+        ],
+        [
+          36,
+          293.44,
+          289.48,
+          305.04
+        ],
+        [
+          36,
+          306.44,
+          105.35,
+          318.04
+        ]
+      ]
+    },
+    "hviletid-2": {
+      "doc": "hviletid",
+      "page": 25,
+      "citation": "Hva du selv kan gjøre",
+      "text": "Rederiet bør planlegge vaktstart og reise slik at det er mulig å starte sin vakt uthvilt.",
+      "size": [
+        595.276,
+        841.89
+      ],
+      "boxes": [
+        [
+          36,
+          140.23,
+          284.45,
+          151.83
+        ],
+        [
+          36,
+          153.23,
+          131.12,
+          164.83
+        ]
+      ]
+    },
+    "hviletid-3": {
+      "doc": "hviletid",
+      "page": 30,
+      "citation": "Mer om reglene · Utdypet",
+      "text": "Hovedregelen for sjøfolk er at hviletiden skal være 10 timer i løpet av en hvilken som helst periode på 24 timer, og 77 timer i en hvilken som helst periode på 168 timer (tilsvarer 7 døgn).",
+      "size": [
+        595.276,
+        841.89
+      ],
+      "boxes": [
+        [
+          303.64,
+          92.05,
+          551.59,
+          103.65
+        ],
+        [
+          303.64,
+          105.05,
+          557.21,
+          116.65
+        ],
+        [
+          303.64,
+          118.05,
+          554.72,
+          129.65
+        ]
+      ]
+    }
+  },
+  "provisions": [
+    {
+      "id": "hviletid-1",
+      "doc": "hviletid",
+      "section": 1,
+      "paragraph": 1,
+      "cite": "Reglene – overordnet · Fastsettelse av bemanning",
+      "title": "Fastsettelse av sikkerhetsbemanning",
+      "topic": "Seafarers’ rest time",
+      "passage": "hviletid-1",
+      "tags": [
+        {
+          "concept": "restTime",
+          "label": "Seafarers’ rest time",
+          "role": "Requirement",
+          "proofs": [
+            "hviletid-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hviletid-2",
+      "doc": "hviletid",
+      "section": 2,
+      "paragraph": 1,
+      "cite": "Hva du selv kan gjøre",
+      "title": "Planlegging av vaktstart og reise",
+      "topic": "Seafarers’ rest time",
+      "passage": "hviletid-2",
+      "tags": [
+        {
+          "concept": "restTime",
+          "label": "Seafarers’ rest time",
+          "role": "Requirement",
+          "proofs": [
+            "hviletid-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hviletid-3",
+      "doc": "hviletid",
+      "section": 3,
+      "paragraph": 1,
+      "cite": "Mer om reglene · Utdypet",
+      "title": "Hovedregelen for hviletid i 24 og 168 timer",
+      "topic": "Seafarers’ rest time",
+      "passage": "hviletid-3",
+      "tags": [
+        {
+          "concept": "restTime",
+          "label": "Seafarers’ rest time",
+          "role": "Requirement",
+          "proofs": [
+            "hviletid-3"
+          ]
+        }
+      ]
+    }
+  ],
+  "logic": {
+    "hviletid-1": {
+      "rules": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "Hvert enkelt skip skal ha sikkerhetsbemanning fastsatt av Sjøfartsdirektoratet, med bestemte stillingsbetegnelser og kvalifikasjonskrav mv. som er nødvendig for å ivareta skipets og de ombordværendes sikkerhet og hindre forurensning av det marine miljø.",
+              "proof": "hviletid-1"
+            }
+          ]
+        }
+      ]
+    },
+    "hviletid-2": {
+      "rules": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "Rederiet bør planlegge vaktstart og reise slik at det er mulig å starte sin vakt uthvilt.",
+              "proof": "hviletid-2"
+            }
+          ]
+        }
+      ]
+    },
+    "hviletid-3": {
+      "rules": [
+        {
+          "when": [
+            {
+              "text": "Hovedregelen for sjøfolk",
+              "proof": "hviletid-3"
+            }
+          ],
+          "then": [
+            {
+              "text": "hviletiden skal være 10 timer i løpet av en hvilken som helst periode på 24 timer,",
+              "proof": "hviletid-3"
+            },
+            {
+              "text": "77 timer i en hvilken som helst periode på 168 timer (tilsvarer 7 døgn).",
+              "proof": "hviletid-3"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "semantic": {
+    "hviletid-1": [
+      [
+        "Ordlyd",
+        [
+          [
+            "subject",
+            "Hvert enkelt skip",
+            "hviletid-1"
+          ],
+          [
+            "obligation",
+            "skal ha sikkerhetsbemanning fastsatt av Sjøfartsdirektoratet, med bestemte stillingsbetegnelser og kvalifikasjonskrav mv. som er nødvendig for å ivareta skipets og de ombordværendes sikkerhet og hindre forurensning av det marine miljø.",
+            "hviletid-1"
+          ]
+        ]
+      ]
+    ],
+    "hviletid-2": [
+      [
+        "Ordlyd",
+        [
+          [
+            "obligation",
+            "Rederiet bør planlegge vaktstart og reise slik at det er mulig å starte sin vakt uthvilt.",
+            "hviletid-2"
+          ]
+        ]
+      ]
+    ],
+    "hviletid-3": [
+      [
+        "Ordlyd",
+        [
+          [
+            "subject",
+            "Hovedregelen for sjøfolk er at hviletiden",
+            "hviletid-3"
+          ],
+          [
+            "obligation",
+            "skal være 10 timer i løpet av en hvilken som helst periode på 24 timer, og 77 timer i en hvilken som helst periode på 168 timer (tilsvarer 7 døgn).",
+            "hviletid-3"
+          ]
+        ]
+      ]
+    ]
+  }
+}

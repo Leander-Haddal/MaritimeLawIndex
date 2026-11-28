@@ -1,0 +1,550 @@
+{
+  "document": {
+    "libraryRegion": "EU",
+    "jurisdiction": "NO",
+    "id": "RSR 13-2021",
+    "title": "Endring i flere forskrifter til skipssikkerhetsloven",
+    "short": "Endring av skipssikkerhetsforskrifter 2021",
+    "authority": "Sjøfartsdirektoratet",
+    "category": "Regelverksrundskriv",
+    "edition": "RSR 13-2021 · 5. november 2021",
+    "year": 2021,
+    "language": "nb",
+    "filename": "rsr-13-2021.pdf",
+    "publisher": "https://www.sdir.no/contentassets/f785d773998d477894f97609f8b0928f/rsr-13-2021.pdf",
+    "publisherName": "Sjøfartsdirektoratet",
+    "sha256": "0f47729b509d9c2fe5a86ab6db215ff98bcdb220afc5ba2cccb8018435bb52e6",
+    "pages": 14,
+    "tagEvidence": {
+      "authority": "passasjer2021-issuer"
+    },
+    "officialTitle": "Endring i flere forskrifter til skipssikkerhetsloven som følge av endringer i direktiv 2009/45 om innenriks passasjerskip og behov for endring av reglene om bunntilsyn for lasteskip",
+    "country": "Norway"
+  },
+  "passages": {
+    "passasjer2021-issuer": {
+      "doc": "passasjer2021",
+      "page": 1,
+      "citation": "RSR 13-2021",
+      "text": "Sjøfartsdirektoratets rundskriv består av 2 serier, serie R: Forskrifter, lover og konvensjoner, og serie V: Veiledninger og fortolkninger.",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          68.64,
+          791.44,
+          566.12,
+          800.77
+        ]
+      ]
+    },
+    "passasjer2021-1": {
+      "doc": "passasjer2021",
+      "page": 2,
+      "citation": "1 Innledning · Rettelser",
+      "text": "Teksten «som trafikkerer ruter» er fjernet fra § 8 andre ledd bokstav c punkt 2 og tredje ledd bokstav d punkt 2. Teksten skulle ha vært fjernet i opprinnelig forskriftsmanus, og ordene gir ingen mening slik de står i opprinnelig forskriftsmanus.",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          65.16,
+          79.39,
+          535.85,
+          92.2
+        ],
+        [
+          65.16,
+          92.83,
+          538.03,
+          105.63
+        ],
+        [
+          65.16,
+          106.26,
+          220.05,
+          119.07
+        ]
+      ]
+    },
+    "passasjer2021-2": {
+      "doc": "passasjer2021",
+      "page": 2,
+      "citation": "1 Innledning · Rettelser",
+      "text": "I § 8D andre ledd bokstav c erstattes ordlyden \"bevegelseshemninger\" med ordlyden \"nedsatt bevegelsesevne\". Opprinnelig forskriftsmanus sa at «funksjonshemninger» skulle erstattes med «nedsatt bevegelsesevne», men denne ordlyden er ikke brukt i § 8D andre ledd bokstav c.",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          65.16,
+          133.13,
+          495.16,
+          145.94
+        ],
+        [
+          65.16,
+          146.46,
+          502.65,
+          159.27
+        ],
+        [
+          65.16,
+          159.9,
+          475.91,
+          172.7
+        ]
+      ]
+    },
+    "passasjer2021-3": {
+      "doc": "passasjer2021",
+      "page": 2,
+      "citation": "1 Innledning · Bunntilsyn",
+      "text": "Norske skip som skal ha sikkerhetssertifikat for konstruksjon av lasteskip (CCC) skal gjennomgå tilsyn som beskrevet i sertifikatforskriften § 9, basert på Survey Guidelines under the Harmonized System of Survey and Certification (HSSC). Sjøfartsdirektoratet gjeninnfører adgangen til at annenhver inspeksjon av utsiden av fartøyets bunn kan gjennomføres med fartøyet flytende.",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          65.13,
+          536.16,
+          533.64,
+          548.97
+        ],
+        [
+          65.13,
+          550.56,
+          527.02,
+          563.36
+        ],
+        [
+          65.13,
+          565.07,
+          504.61,
+          577.88
+        ],
+        [
+          65.14,
+          579.59,
+          526.64,
+          592.4
+        ]
+      ]
+    },
+    "passasjer2021-4": {
+      "doc": "passasjer2021",
+      "page": 5,
+      "citation": "Nye tekniske regler",
+      "text": "Vedlegg I avsnitt 1 gjelder i EU for skip som er kjølstrukket eller som var på et tilsvarende byggetrinn før 19. september 2021. Vedlegg I avsnitt 2 gjelder i EU for skip som er kjølstrukket eller som var på et tilsvarende byggetrinn 19. september 2021 eller senere.",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          65.16,
+          116.35,
+          528.19,
+          129.16
+        ],
+        [
+          65.16,
+          130.87,
+          504.89,
+          143.68
+        ],
+        [
+          65.16,
+          145.39,
+          315.61,
+          158.2
+        ]
+      ]
+    },
+    "passasjer2021-5": {
+      "doc": "passasjer2021",
+      "page": 5,
+      "citation": "Nye tekniske regler",
+      "text": "For å få et ensartet teknisk regelverk i EU/EØS-området har Sjøfartsdirektoratet fastsatt at samme dato skal være avgjørende i den norske forskriften.",
+      "size": [
+        595.32,
+        842.04
+      ],
+      "boxes": [
+        [
+          65.16,
+          167.83,
+          526.35,
+          180.64
+        ],
+        [
+          65.14,
+          182.35,
+          508.85,
+          195.16
+        ],
+        [
+          65.14,
+          196.87,
+          327.94,
+          209.68
+        ]
+      ]
+    }
+  },
+  "provisions": [
+    {
+      "id": "passasjer2021-1",
+      "doc": "passasjer2021",
+      "section": 1,
+      "paragraph": 1,
+      "cite": "1 Innledning · Rettelser",
+      "title": "Redaksjonell rettelse av § 8",
+      "topic": "Hull bottom inspections",
+      "passage": "passasjer2021-1",
+      "tags": [
+        {
+          "concept": "hullInspection",
+          "label": "Hull bottom inspections",
+          "role": "Reference",
+          "proofs": [
+            "passasjer2021-1"
+          ]
+        },
+        {
+          "concept": "amendment",
+          "label": "Regulatory amendment",
+          "role": "Reference",
+          "proofs": [
+            "passasjer2021-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passasjer2021-2",
+      "doc": "passasjer2021",
+      "section": 2,
+      "paragraph": 1,
+      "cite": "1 Innledning · Rettelser",
+      "title": "Endret ordlyd i § 8D",
+      "topic": "Hull bottom inspections",
+      "passage": "passasjer2021-2",
+      "tags": [
+        {
+          "concept": "hullInspection",
+          "label": "Hull bottom inspections",
+          "role": "Reference",
+          "proofs": [
+            "passasjer2021-2"
+          ]
+        },
+        {
+          "concept": "amendment",
+          "label": "Regulatory amendment",
+          "role": "Reference",
+          "proofs": [
+            "passasjer2021-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passasjer2021-3",
+      "doc": "passasjer2021",
+      "section": 3,
+      "paragraph": 1,
+      "cite": "1 Innledning · Bunntilsyn",
+      "title": "Tilsyn for lasteskip med konstruksjonssertifikat",
+      "topic": "Hull bottom inspections",
+      "passage": "passasjer2021-3",
+      "tags": [
+        {
+          "concept": "hullInspection",
+          "label": "Hull bottom inspections",
+          "role": "Requirement",
+          "proofs": [
+            "passasjer2021-3"
+          ]
+        },
+        {
+          "concept": "amendment",
+          "label": "Regulatory amendment",
+          "role": "Reference",
+          "proofs": [
+            "passasjer2021-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passasjer2021-4",
+      "doc": "passasjer2021",
+      "section": 4,
+      "paragraph": 1,
+      "cite": "Nye tekniske regler",
+      "title": "Byggetrinn og dato i vedlegg I",
+      "topic": "Hull bottom inspections",
+      "passage": "passasjer2021-4",
+      "tags": [
+        {
+          "concept": "hullInspection",
+          "label": "Hull bottom inspections",
+          "role": "Scope",
+          "proofs": [
+            "passasjer2021-4"
+          ]
+        },
+        {
+          "concept": "amendment",
+          "label": "Regulatory amendment",
+          "role": "Reference",
+          "proofs": [
+            "passasjer2021-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passasjer2021-5",
+      "doc": "passasjer2021",
+      "section": 5,
+      "paragraph": 1,
+      "cite": "Nye tekniske regler",
+      "title": "Skjæringsdato i den norske forskriften",
+      "topic": "Hull bottom inspections",
+      "passage": "passasjer2021-5",
+      "tags": [
+        {
+          "concept": "hullInspection",
+          "label": "Hull bottom inspections",
+          "role": "Reference",
+          "proofs": [
+            "passasjer2021-5"
+          ]
+        },
+        {
+          "concept": "amendment",
+          "label": "Regulatory amendment",
+          "role": "Reference",
+          "proofs": [
+            "passasjer2021-5"
+          ]
+        }
+      ]
+    }
+  ],
+  "logic": {
+    "passasjer2021-1": {
+      "rules": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "Teksten «som trafikkerer ruter» er fjernet fra § 8 andre ledd bokstav c punkt 2 og tredje ledd bokstav d punkt 2. Teksten skulle ha vært fjernet i opprinnelig forskriftsmanus, og ordene gir ingen mening slik de står i opprinnelig forskriftsmanus.",
+              "proof": "passasjer2021-1"
+            }
+          ]
+        }
+      ]
+    },
+    "passasjer2021-2": {
+      "rules": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "I § 8D andre ledd bokstav c erstattes ordlyden \"bevegelseshemninger\" med ordlyden \"nedsatt bevegelsesevne\". Opprinnelig forskriftsmanus sa at «funksjonshemninger» skulle erstattes med «nedsatt bevegelsesevne», men denne ordlyden er ikke brukt i § 8D andre ledd bokstav c.",
+              "proof": "passasjer2021-2"
+            }
+          ]
+        }
+      ]
+    },
+    "passasjer2021-3": {
+      "rules": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "Norske skip som skal ha sikkerhetssertifikat for konstruksjon av lasteskip (CCC) skal gjennomgå tilsyn som beskrevet i sertifikatforskriften § 9, basert på Survey Guidelines under the Harmonized System of Survey and Certification (HSSC). Sjøfartsdirektoratet gjeninnfører adgangen til at annenhver inspeksjon av utsiden av fartøyets bunn kan gjennomføres med fartøyet flytende.",
+              "proof": "passasjer2021-3"
+            }
+          ]
+        }
+      ]
+    },
+    "passasjer2021-4": {
+      "rules": [
+        {
+          "when": [
+            {
+              "text": "skip som er kjølstrukket eller som var på et tilsvarende byggetrinn før 19. september 2021.",
+              "proof": "passasjer2021-4"
+            }
+          ],
+          "then": [
+            {
+              "text": "Vedlegg I avsnitt 1 gjelder i EU",
+              "proof": "passasjer2021-4"
+            }
+          ]
+        },
+        {
+          "when": [
+            {
+              "text": "skip som er kjølstrukket eller som var på et tilsvarende byggetrinn 19. september 2021 eller senere.",
+              "proof": "passasjer2021-4"
+            }
+          ],
+          "then": [
+            {
+              "text": "Vedlegg I avsnitt 2 gjelder i EU",
+              "proof": "passasjer2021-4"
+            }
+          ]
+        }
+      ]
+    },
+    "passasjer2021-5": {
+      "rules": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "For å få et ensartet teknisk regelverk i EU/EØS-området har Sjøfartsdirektoratet fastsatt at samme dato skal være avgjørende i den norske forskriften.",
+              "proof": "passasjer2021-5"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "semantic": {
+    "passasjer2021-1": [
+      [
+        "Ordlyd",
+        [
+          [
+            "reference",
+            "Teksten «som trafikkerer ruter» er fjernet fra § 8 andre ledd bokstav c punkt 2 og tredje ledd bokstav d punkt 2. Teksten skulle ha vært fjernet i opprinnelig forskriftsmanus, og ordene gir ingen mening slik de står i opprinnelig forskriftsmanus.",
+            "passasjer2021-1"
+          ]
+        ]
+      ]
+    ],
+    "passasjer2021-2": [
+      [
+        "Ordlyd",
+        [
+          [
+            "reference",
+            "I § 8D andre ledd bokstav c erstattes ordlyden \"bevegelseshemninger\" med ordlyden \"nedsatt bevegelsesevne\". Opprinnelig forskriftsmanus sa at «funksjonshemninger» skulle erstattes med «nedsatt bevegelsesevne», men denne ordlyden er ikke brukt i § 8D andre ledd bokstav c.",
+            "passasjer2021-2"
+          ]
+        ]
+      ]
+    ],
+    "passasjer2021-3": [
+      [
+        "Ordlyd",
+        [
+          [
+            "connector",
+            "som",
+            "passasjer2021-3"
+          ],
+          [
+            "obligation",
+            "skal",
+            "passasjer2021-3"
+          ],
+          [
+            "obligation",
+            "skal",
+            "passasjer2021-3"
+          ],
+          [
+            "connector",
+            "som",
+            "passasjer2021-3"
+          ],
+          [
+            "reference",
+            "§ 9",
+            "passasjer2021-3"
+          ],
+          [
+            "connector",
+            "med",
+            "passasjer2021-3"
+          ]
+        ]
+      ]
+    ],
+    "passasjer2021-4": [
+      [
+        "Ordlyd",
+        [
+          [
+            "subject",
+            "Vedlegg I avsnitt 1",
+            "passasjer2021-4"
+          ],
+          [
+            "scope",
+            "gjelder i EU for skip som er kjølstrukket eller som var på et tilsvarende byggetrinn",
+            "passasjer2021-4"
+          ],
+          [
+            "criterion",
+            "før 19. september 2021",
+            "passasjer2021-4"
+          ],
+          [
+            "scope",
+            ".",
+            "passasjer2021-4"
+          ],
+          [
+            "subject",
+            "Vedlegg I avsnitt 2",
+            "passasjer2021-4"
+          ],
+          [
+            "scope",
+            "gjelder i EU for skip som er kjølstrukket eller som var på et tilsvarende byggetrinn",
+            "passasjer2021-4"
+          ],
+          [
+            "criterion",
+            "19. september 2021",
+            "passasjer2021-4"
+          ],
+          [
+            "scope",
+            "eller senere.",
+            "passasjer2021-4"
+          ]
+        ]
+      ]
+    ],
+    "passasjer2021-5": [
+      [
+        "Ordlyd",
+        [
+          [
+            "reference",
+            "For å få et ensartet teknisk regelverk i EU/EØS-området har Sjøfartsdirektoratet fastsatt at samme dato skal være avgjørende i den norske forskriften.",
+            "passasjer2021-5"
+          ]
+        ]
+      ]
+    ]
+  }
+}

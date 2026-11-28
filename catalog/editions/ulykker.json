@@ -1,0 +1,435 @@
+{
+  "document": {
+    "libraryRegion": "EU",
+    "jurisdiction": "NO",
+    "id": "Veiledning om ulykkesrapportering",
+    "title": "Melding og rapportering av ulykker til Sjøfartsdirektoratet m.fl.",
+    "short": "Melding og rapportering av ulykker",
+    "authority": "Sjøfartsdirektoratet",
+    "category": "Veiledninger",
+    "edition": "Veiledning · PDF fra 2013",
+    "year": 2013,
+    "language": "nb",
+    "filename": "melding-og-rapportering-av-ulykker.pdf",
+    "publisher": "https://www.sdir.no/contentassets/af8ef94cf43d4dcfa74a99fb8de9856a/melding-og-rapportering-av-ulykker.pdf",
+    "publisherName": "Sjøfartsdirektoratet",
+    "sha256": "16eeb693d7a4a7f21d7f717ebe6f4c5493ad32f2d03419e5d9f582e451946e00",
+    "pages": 4,
+    "officialTitle": "Melding og rapportering av ulykker til Sjøfartsdirektoratet m.fl.",
+    "country": "Norway"
+  },
+  "passages": {
+    "ulykker-1": {
+      "doc": "ulykker",
+      "page": 1,
+      "citation": "Virkeområde",
+      "text": "Veiledningen gjelder ved normal drift av fartøy som er omfattet av forskrift 27. juni 2008 nr. 744 om melde- og rapporteringsplikt ved sjøulykker og andre hendelser til sjøs, herunder flyttbare innretninger, fiskefartøy og fritidsbåter.",
+      "size": [
+        595.32,
+        841.92
+      ],
+      "boxes": [
+        [
+          36,
+          173.11,
+          530.44,
+          185.92
+        ],
+        [
+          35.99,
+          188.47,
+          515.53,
+          201.28
+        ],
+        [
+          35.99,
+          204.07,
+          88.93,
+          216.87
+        ]
+      ]
+    },
+    "ulykker-2": {
+      "doc": "ulykker",
+      "page": 1,
+      "citation": "1 Melding",
+      "text": "Med melding menes muntlig melding uten ugrunnet opphold.",
+      "size": [
+        595.32,
+        841.92
+      ],
+      "boxes": [
+        [
+          36,
+          318.67,
+          312.41,
+          331.48
+        ]
+      ]
+    },
+    "ulykker-3": {
+      "doc": "ulykker",
+      "page": 1,
+      "citation": "1 Melding",
+      "text": "Ved behov for assistanse (evakuering, redning m.m.) eller fare for oljeutslipp gis meldingen til hovedredningssentral eller kystradiostasjon. Hovedredningssentralen vil melde videre til øvrige etater (Kystverket, Sjøfartsdirektoratet, Politi, SHT).",
+      "size": [
+        595.32,
+        841.92
+      ],
+      "boxes": [
+        [
+          36,
+          343.99,
+          553.58,
+          356.79
+        ],
+        [
+          36,
+          359.46,
+          540.3,
+          372.27
+        ],
+        [
+          36,
+          375.06,
+          87.49,
+          387.87
+        ]
+      ]
+    },
+    "ulykker-4": {
+      "doc": "ulykker",
+      "page": 1,
+      "citation": "1 Melding",
+      "text": "Ved ulykke på fritidsbåt kan melding gis til politiet i stedet for å melde fra til de ovennevnte instansene.",
+      "size": [
+        595.32,
+        841.92
+      ],
+      "boxes": [
+        [
+          35.98,
+          456.77,
+          497.87,
+          469.58
+        ]
+      ]
+    },
+    "ulykker-5": {
+      "doc": "ulykker",
+      "page": 1,
+      "citation": "2 Rapport",
+      "text": "Skipsfører eller rederi skal rapportere alle sjøulykker og arbeidsulykker skriftlig til Sjøfartsdirektoratet innen 72 timer etter hendelsen – uavhengig av om det er gitt melding om ulykken eller ikke.",
+      "size": [
+        595.32,
+        841.92
+      ],
+      "boxes": [
+        [
+          36,
+          596.83,
+          556.68,
+          609.64
+        ],
+        [
+          35.99,
+          612.31,
+          378.2,
+          625.12
+        ]
+      ]
+    }
+  },
+  "provisions": [
+    {
+      "id": "ulykker-1",
+      "doc": "ulykker",
+      "section": 1,
+      "paragraph": 1,
+      "cite": "Virkeområde",
+      "title": "Veiledningens virkeområde",
+      "topic": "Accident reporting",
+      "passage": "ulykker-1",
+      "tags": [
+        {
+          "concept": "incidentReporting",
+          "label": "Accident reporting",
+          "role": "Scope",
+          "proofs": [
+            "ulykker-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ulykker-2",
+      "doc": "ulykker",
+      "section": 2,
+      "paragraph": 1,
+      "cite": "1 Melding",
+      "title": "Muntlig melding uten ugrunnet opphold",
+      "topic": "Accident reporting",
+      "passage": "ulykker-2",
+      "tags": [
+        {
+          "concept": "incidentReporting",
+          "label": "Accident reporting",
+          "role": "Definition",
+          "proofs": [
+            "ulykker-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ulykker-3",
+      "doc": "ulykker",
+      "section": 3,
+      "paragraph": 1,
+      "cite": "1 Melding",
+      "title": "Melding ved behov for assistanse eller fare for oljeutslipp",
+      "topic": "Accident reporting",
+      "passage": "ulykker-3",
+      "tags": [
+        {
+          "concept": "incidentReporting",
+          "label": "Accident reporting",
+          "role": "Requirement",
+          "proofs": [
+            "ulykker-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ulykker-4",
+      "doc": "ulykker",
+      "section": 4,
+      "paragraph": 1,
+      "cite": "1 Melding",
+      "title": "Melding om fritidsbåtulykke til politiet",
+      "topic": "Accident reporting",
+      "passage": "ulykker-4",
+      "tags": [
+        {
+          "concept": "incidentReporting",
+          "label": "Accident reporting",
+          "role": "Requirement",
+          "proofs": [
+            "ulykker-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ulykker-5",
+      "doc": "ulykker",
+      "section": 5,
+      "paragraph": 1,
+      "cite": "2 Rapport",
+      "title": "Skriftlig rapport innen 72 timer",
+      "topic": "Accident reporting",
+      "passage": "ulykker-5",
+      "tags": [
+        {
+          "concept": "incidentReporting",
+          "label": "Accident reporting",
+          "role": "Requirement",
+          "proofs": [
+            "ulykker-5"
+          ]
+        }
+      ]
+    }
+  ],
+  "logic": {
+    "ulykker-1": {
+      "rules": [
+        {
+          "when": [
+            {
+              "text": "ved normal drift av fartøy som er omfattet av forskrift 27. juni 2008 nr. 744 om melde- og rapporteringsplikt ved sjøulykker og andre hendelser til sjøs, herunder flyttbare innretninger, fiskefartøy og fritidsbåter.",
+              "proof": "ulykker-1"
+            }
+          ],
+          "then": [
+            {
+              "text": "Veiledningen gjelder",
+              "proof": "ulykker-1"
+            }
+          ]
+        }
+      ]
+    },
+    "ulykker-2": {
+      "rules": [],
+      "classifications": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "Med melding menes muntlig melding uten ugrunnet opphold.",
+              "proof": "ulykker-2"
+            }
+          ]
+        }
+      ]
+    },
+    "ulykker-3": {
+      "rules": [
+        {
+          "when": [
+            {
+              "text": "Ved behov for assistanse (evakuering, redning m.m.) eller fare for oljeutslipp",
+              "proof": "ulykker-3"
+            }
+          ],
+          "then": [
+            {
+              "text": "gis meldingen til hovedredningssentral eller kystradiostasjon. Hovedredningssentralen vil melde videre til øvrige etater (Kystverket, Sjøfartsdirektoratet, Politi, SHT).",
+              "proof": "ulykker-3"
+            }
+          ]
+        }
+      ]
+    },
+    "ulykker-4": {
+      "rules": [
+        {
+          "when": [
+            {
+              "text": "Ved ulykke på fritidsbåt",
+              "proof": "ulykker-4"
+            }
+          ],
+          "then": [
+            {
+              "text": "kan melding gis til politiet i stedet for å melde fra til de ovennevnte instansene.",
+              "proof": "ulykker-4"
+            }
+          ]
+        }
+      ]
+    },
+    "ulykker-5": {
+      "rules": [
+        {
+          "when": [],
+          "then": [
+            {
+              "text": "Skipsfører eller rederi skal rapportere alle sjøulykker og arbeidsulykker skriftlig til Sjøfartsdirektoratet innen 72 timer etter hendelsen – uavhengig av om det er gitt melding om ulykken eller ikke.",
+              "proof": "ulykker-5"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "semantic": {
+    "ulykker-1": [
+      [
+        "Ordlyd",
+        [
+          [
+            "connector",
+            "som",
+            "ulykker-1"
+          ],
+          [
+            "reference",
+            "forskrift 27. juni 2008 nr. 744",
+            "ulykker-1"
+          ],
+          [
+            "connector",
+            "og",
+            "ulykker-1"
+          ],
+          [
+            "connector",
+            "og",
+            "ulykker-1"
+          ],
+          [
+            "connector",
+            "og",
+            "ulykker-1"
+          ]
+        ]
+      ]
+    ],
+    "ulykker-2": [
+      [
+        "Ordlyd",
+        [
+          [
+            "definition",
+            "Med melding menes muntlig melding uten ugrunnet opphold.",
+            "ulykker-2"
+          ]
+        ]
+      ]
+    ],
+    "ulykker-3": [
+      [
+        "Vilkår og følge",
+        [
+          [
+            "criterion",
+            "Ved behov for assistanse (evakuering, redning m.m.) eller fare for oljeutslipp",
+            "ulykker-3"
+          ],
+          [
+            "obligation",
+            "gis meldingen til hovedredningssentral eller kystradiostasjon. Hovedredningssentralen vil melde videre til øvrige etater (Kystverket, Sjøfartsdirektoratet, Politi, SHT).",
+            "ulykker-3"
+          ]
+        ]
+      ]
+    ],
+    "ulykker-4": [
+      [
+        "Vilkår og følge",
+        [
+          [
+            "criterion",
+            "Ved ulykke på fritidsbåt",
+            "ulykker-4"
+          ],
+          [
+            "obligation",
+            "kan melding gis til politiet i stedet for å melde fra til de ovennevnte instansene.",
+            "ulykker-4"
+          ]
+        ]
+      ]
+    ],
+    "ulykker-5": [
+      [
+        "Ordlyd",
+        [
+          [
+            "connector",
+            "eller",
+            "ulykker-5"
+          ],
+          [
+            "obligation",
+            "skal",
+            "ulykker-5"
+          ],
+          [
+            "connector",
+            "og",
+            "ulykker-5"
+          ],
+          [
+            "connector",
+            "eller",
+            "ulykker-5"
+          ]
+        ]
+      ]
+    ]
+  }
+}
