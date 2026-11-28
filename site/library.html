@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f6f3">
+  <title>Library · Maritime Law Index</title>
+  <link rel="stylesheet" href="css/browser.css">
+  <link rel="stylesheet" href="css/library.css">
+  <script defer src="js/source-data.js"></script>
+  <script defer src="js/collection.js"></script>
+  <script defer src="js/browser-dom.js"></script>
+  <script defer src="js/source-excerpt.js"></script>
+  <script defer src="js/library-annotations.js"></script>
+  <script defer src="js/library-rules.js"></script>
+  <script defer src="js/library-logic.js"></script>
+  <script defer src="js/library-analysis.js"></script>
+  <script defer src="js/library.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to library</a>
+  <div id="workspace">
+    <header class="workspace-head">
+      <a class="wordmark" href="index.html">Maritime Law <em>Index</em></a>
+      <nav class="header-nav" aria-label="Main navigation">
+        <a href="index.html">Search</a>
+        <a href="compare.html">Compare</a>
+        <a href="library.html" aria-current="page">Library</a>
+      </nav>
+    </header>
+    <main id="main" class="library-layout" aria-label="Library" tabindex="-1">
+      <nav class="library-index" aria-label="Document index">
+        <details id="library-index" open>
+          <summary>Library index</summary>
+          <div id="library-tree"></div>
+        </details>
+      </nav>
+      <section class="library-reader" aria-label="Document reader">
+        <div class="library-tabs" role="tablist" aria-label="Reading view">
+          <button id="tab-info" type="button" role="tab" aria-selected="true" aria-controls="library-panel">Info</button>
+          <button id="tab-pdf" type="button" role="tab" aria-selected="false" aria-controls="library-panel" tabindex="-1">Original PDF</button>
+          <button id="tab-logic" type="button" role="tab" aria-selected="false" aria-controls="library-panel" tabindex="-1">Logic map</button>
+          <button id="tab-semantic" type="button" role="tab" aria-selected="false" aria-controls="library-panel" tabindex="-1">Semantic</button>
+        </div>
+        <div id="library-panel" role="tabpanel" aria-labelledby="tab-info" tabindex="0"></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
