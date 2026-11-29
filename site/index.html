@@ -1,94 +1,68 @@
 <!doctype html>
-<html lang="en" class="search-page">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f5f6f3">
-  <title>Search · Maritime Law Index</title>
-  <link rel="stylesheet" href="css/browser.css">
+  <title>Library · Maritime Law Index</title>
+  <link rel="stylesheet" href="css/library.css">
   <script defer src="js/source-catalog.js"></script>
   <script defer src="js/source-data.js"></script>
-  <script defer src="js/collection.js"></script>
   <script defer src="js/browser-dom.js"></script>
-  <script defer src="js/search-index.js"></script>
-  <script defer src="js/vessel-filters.js"></script>
-  <script defer src="js/reader.js"></script>
-  <script defer src="js/source-excerpt.js"></script>
-  <script defer src="js/source-inspector.js"></script>
-  <script defer src="js/tag-picker.js"></script>
-  <script defer src="js/tag-search.js"></script>
-  <script defer src="js/tag-drag.js"></script>
-  <script defer src="js/section-index.js"></script>
-  <script defer src="js/result-cards.js"></script>
-  <script defer src="js/result-pages.js"></script>
-  <script defer src="js/browser.js"></script>
+  <script defer src="js/library-pdf-text.js"></script>
+  <script defer src="js/library-tag-drag.js"></script>
+  <script defer src="js/library-tags.js"></script>
+  <script defer src="js/library-tag-excerpts.js"></script>
+  <script defer src="js/library-pdf-preview.js"></script>
+  <script defer src="js/library.js"></script>
 </head>
 <body>
-  <a class="skip" href="#provision-list">Skip to search results</a>
+  <a class="skip" href="#main">Skip to library</a>
   <div id="workspace">
     <header class="workspace-head">
-      <a class="wordmark" href="index.html">Maritime Law <em>Index</em></a>
-      <nav class="header-nav" aria-label="Main navigation">
-        <a href="index.html" aria-current="page">Search</a>
-        <a href="compare.html">Compare</a>
-        <a href="library.html">Library</a>
-      </nav>
+      <a class="wordmark" href="./">Maritime Law <em>Index</em></a>
     </header>
-    <main class="browser-content">
-      <h1 class="sr-only">Search</h1>
-      <div class="search-area">
-        <form class="word-search" id="search-form" role="search" autocomplete="off">
+    <main id="main" class="library-layout" aria-label="Library" tabindex="-1">
+      <div class="library-search" role="search" aria-label="Library search">
+        <form class="word-search" id="library-search-form" autocomplete="off">
           <span class="search-icon" aria-hidden="true"></span>
-          <label class="sr-only" for="query">Search provisions, sources, or tags</label>
-          <input id="query" type="search" role="combobox" aria-autocomplete="list" aria-controls="tag-suggestions" aria-expanded="false" placeholder="Search text or tags, e.g. length, flag, bulkheads…">
-          <kbd aria-hidden="true">/</kbd><button class="primary" type="submit">Search</button>
+          <label class="sr-only" for="library-query">Custom tag text</label>
+          <input id="library-query" type="search" placeholder="Type a custom tag…">
+          <button class="primary" type="submit">Search</button>
         </form>
-        <div id="tag-suggestions" role="listbox" aria-label="Matching tags" hidden></div>
+        <div>
+          <div id="filter-groups">
+            <section class="filter-group must" aria-labelledby="must-title" data-tag-group="must">
+              <div class="group-heading"><span class="operator">AND</span><h2 id="must-title">Must include</h2></div>
+              <p>Every selected tag must match.</p>
+              <div class="filter-list" id="library-must-tags"><button class="add-tag" type="button" aria-label="Add AND tag">+ Add tag</button></div>
+            </section>
+            <section class="filter-group any" aria-labelledby="any-title" data-tag-group="any">
+              <div class="group-heading"><span class="operator">OR</span><h2 id="any-title">At least one of</h2></div>
+              <p>Match one or more of these tags.</p>
+              <div class="filter-list" id="library-any-tags"><button class="add-tag" type="button" aria-label="Add OR tag">+ Add tag</button></div>
+            </section>
+          </div>
+          <p id="library-search-status" role="status"></p>
+          <p id="library-tag-move-status" class="sr-only" role="status"></p>
+        </div>
       </div>
-      <div id="filter-groups">
-        <section class="filter-group must" data-group="must" aria-labelledby="must-title">
-          <div class="group-heading"><span class="operator">AND</span><h2 id="must-title">Must include</h2></div>
-          <p>Every selected tag must match.</p>
-          <div class="filter-list" id="must-tags"></div>
-        </section>
-        <section class="filter-group any" data-group="any" aria-labelledby="any-title">
-          <div class="group-heading"><span class="operator">OR</span><h2 id="any-title">At least one of</h2></div>
-          <p>Match one or more of these tags. Drag a tag here to move it.</p>
-          <div class="filter-list" id="any-tags"></div>
-        </section>
-      </div>
-      <fieldset id="result-level" class="result-level">
-        <legend class="sr-only">Result level</legend>
-        <label><input class="sr-only" type="radio" name="result-level" value="provision" checked><span>Provisions</span></label>
-        <label><input class="sr-only" type="radio" name="result-level" value="source" id="result-by-source"><span>Sources</span></label>
-      </fieldset>
-      <div id="search-status" role="status" class="sr-only"></div>
-      <div class="columns" id="search-columns" data-view="results">
-        <nav id="outline" aria-labelledby="outline-title">
-          <h2 id="outline-title"><span class="index-symbol" aria-hidden="true"></span><span id="outline-title-label">Section index</span></h2>
-          <div id="index-tree"></div>
-        </nav>
-        <section class="results" id="provision-list" aria-label="Matching provisions" tabindex="-1">
-          <div id="results"></div>
-          <nav id="result-pagination" aria-label="Result pages" hidden>
-            <button type="button" class="quiet" id="previous-page" aria-controls="results">Previous page</button>
-            <span class="page-summary"><span id="page-position"></span><span id="count"></span></span>
-            <button type="button" class="quiet" id="next-page" aria-controls="results">Next page</button>
-          </nav>
-        </section>
-        <aside id="evidence" aria-labelledby="evidence-title" tabindex="-1"></aside>
-      </div>
+      <nav class="library-index" aria-label="Document index">
+        <details id="library-index" open>
+          <summary>Library index</summary>
+          <div id="library-tree"></div>
+        </details>
+      </nav>
+      <section class="library-reader" aria-label="Document reader">
+        <div id="library-tabs" class="library-tabs" role="tablist" aria-label="Reading view" hidden>
+          <button id="tab-info" type="button" role="tab" aria-selected="true" aria-controls="library-panel">Info</button>
+          <button id="tab-pdf" type="button" role="tab" aria-selected="false" aria-controls="library-panel" tabindex="-1">Original PDF</button>
+          <button id="tab-tags" type="button" role="tab" aria-selected="false" aria-controls="library-panel" tabindex="-1">Tags</button>
+        </div>
+        <p id="library-empty">Select a source edition from the index.</p>
+        <div id="library-panel" role="tabpanel" aria-labelledby="tab-info" tabindex="0" hidden></div>
+      </section>
     </main>
   </div>
-  <dialog id="filter-editor" aria-labelledby="edit-title">
-    <header class="editor-heading"><h2 id="edit-title">Move tag</h2><button class="close" type="button" id="close-editor" aria-label="Close">×</button></header>
-    <div id="edit-body"></div>
-  </dialog>
-  <dialog id="reader" aria-labelledby="reader-title">
-    <div class="reader-header"><div><div id="reader-ref" class="small-label"></div><h2 id="reader-title"></h2></div><button type="button" id="close-reader" class="close" aria-label="Close document">×</button></div>
-    <div id="reader-body"></div>
-    <div class="reader-footer"><a id="local-pdf" target="_blank" rel="noopener">Open PDF in a new tab</a><a id="publisher" target="_blank" rel="noopener">Publisher original</a></div>
-  </dialog>
-  <noscript>Enable JavaScript to search provisions and view their evidence..</noscript>
 </body>
 </html>

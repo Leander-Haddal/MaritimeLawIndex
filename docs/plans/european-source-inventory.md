@@ -1,0 +1,7 @@
+# European maritime source inventory
+
+1. Use official publisher feeds for repeatable bulk discovery. Start with the Publications Office's Cellar graph and its EUR-Lex shipping and fisheries classifications. Preserve official IDs, titles, classification, language and PDF links. Count only editions with a verified published Library asset toward the first 1,000.
+2. Track feed scope, discovery status, and publication by jurisdiction. Use programmatic keys for jurisdiction plus normalized official identifier, canonical PDF URL, and SHA-256. Compare batches against indexed records before downloading and compare content hashes before publishing. Keep rejected, failed, and still-missing items visible in the inventory.
+3. Use bounded downloads and checkpoints so interrupted batches resume. Validate original PDFs, page counts, and selectable text. Publish validated editions in batches and rebuild the Library catalog once per batch.
+4. Keep the low-cost finder for narrow official-publisher coverage gaps. Give it only the relevant publisher, topic, desired document types, and a small batch size. Handle deduplication in Python and bound the number of discovery attempts. Keep the finder focused on metadata.
+5. Run a live initial feed import and adjust it based on observed response formats and failures. Verify the final published count, PDF checksums, country inventory, duplicate handling, and the Library browser. Document which jurisdictions and topics still lack a feed or complete coverage.

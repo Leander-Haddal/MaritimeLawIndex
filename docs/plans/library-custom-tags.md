@@ -1,0 +1,7 @@
+# Library custom tags
+
+1. Enable the Library search field and both Add tag buttons. Enter or Search adds the typed text to AND by default. A group button adds it to that group, or focuses the field and sets the group for the next tag. Give each tag a remove button and deduplicate case-insensitive equivalents within a group.
+2. On the first active filter, use the existing PDF loader to extract searchable text from every page of the original PDFs. Limit concurrent downloads, cache successful results for the lifetime of the page, and share an in-progress load across tag changes. Report PDFs that could not be searched and retry them on the next filter change. An unfiltered Library should show immediately and should not download PDFs for search.
+3. Match the typed text literally, ignoring case and whitespace differences. Require all AND tags and at least one OR tag whenever those groups have tags. Apply only the latest filter result, and restore the full index immediately after the last tag is removed.
+4. Update the existing index entries in place. Count all matching editions under each folder, hide folders with zero matches, and preserve folder expansion and the reader selection. Announce search progress and result totals near the tag controls.
+5. Run a browser regression with terms found in the actual PDFs. Verify AND and OR combinations, no matches, removal of filters, folder totals, selection persistence, and the desktop and mobile reader flows.

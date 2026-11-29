@@ -1,0 +1,53 @@
+jurisdiction,country,published,missing,staged,failed,duplicate,scope
+AD,Andorra,0,0,0,0,0,No discovery feed configured
+AL,Albania,0,0,0,0,0,No discovery feed configured
+AM,Armenia,0,0,0,0,0,No discovery feed configured
+AT,Austria,0,0,0,0,0,No discovery feed configured
+AZ,Azerbaijan,0,0,0,0,0,No discovery feed configured
+BA,Bosnia and Herzegovina,0,0,0,0,0,No discovery feed configured
+BE,Belgium,0,0,0,0,0,No discovery feed configured
+BG,Bulgaria,0,0,0,0,0,No discovery feed configured
+BY,Belarus,0,0,0,0,0,No discovery feed configured
+CH,Switzerland,0,0,0,0,0,No discovery feed configured
+CY,Cyprus,0,0,0,0,0,No discovery feed configured
+CZ,Czechia,0,0,0,0,0,No discovery feed configured
+DE,Germany,0,0,0,0,0,No discovery feed configured
+DK,Denmark,0,0,0,0,0,No discovery feed configured
+EE,Estonia,0,0,0,0,0,No discovery feed configured
+ES,Spain,0,0,0,0,0,No discovery feed configured
+EU,European Union,990,4297,0,1447,1,"Cellar shipping and fisheries classifications, English PDFs"
+FI,Finland,0,0,0,0,0,No discovery feed configured
+FR,France,0,0,0,0,0,No discovery feed configured
+GB,United Kingdom,0,0,0,0,0,No discovery feed configured
+GE,Georgia,0,0,0,0,0,No discovery feed configured
+GR,Greece,0,0,0,0,0,No discovery feed configured
+HR,Croatia,0,0,0,0,0,No discovery feed configured
+HU,Hungary,0,0,0,0,0,No discovery feed configured
+IE,Ireland,0,0,0,0,0,No discovery feed configured
+IS,Iceland,0,0,0,0,0,No discovery feed configured
+IT,Italy,0,0,0,0,0,No discovery feed configured
+KZ,Kazakhstan,0,0,0,0,0,No discovery feed configured
+LI,Liechtenstein,0,0,0,0,0,No discovery feed configured
+LT,Lithuania,0,0,0,0,0,No discovery feed configured
+LU,Luxembourg,0,0,0,0,0,No discovery feed configured
+LV,Latvia,0,0,0,0,0,No discovery feed configured
+MC,Monaco,0,0,0,0,0,No discovery feed configured
+MD,Moldova,0,0,0,0,0,No discovery feed configured
+ME,Montenegro,0,0,0,0,0,No discovery feed configured
+MK,North Macedonia,0,0,0,0,0,No discovery feed configured
+MT,Malta,0,0,0,0,0,No discovery feed configured
+NL,Netherlands,0,0,0,0,0,No discovery feed configured
+NO,Norway,11,0,1,0,0,"Norwegian Maritime Authority, targeted discovery"
+PL,Poland,0,0,0,0,0,No discovery feed configured
+PT,Portugal,0,0,0,0,0,No discovery feed configured
+RO,Romania,0,0,0,0,0,No discovery feed configured
+RS,Serbia,0,0,0,0,0,No discovery feed configured
+RU,Russia,0,0,0,0,0,No discovery feed configured
+SE,Sweden,0,0,0,0,0,No discovery feed configured
+SI,Slovenia,0,0,0,0,0,No discovery feed configured
+SK,Slovakia,0,0,0,0,0,No discovery feed configured
+SM,San Marino,0,0,0,0,0,No discovery feed configured
+TR,Türkiye,0,0,0,0,0,No discovery feed configured
+UA,Ukraine,0,0,0,0,0,No discovery feed configured
+VA,Vatican City,0,0,0,0,0,No discovery feed configured
+XK,Kosovo,0,0,0,0,0,No discovery feed configured

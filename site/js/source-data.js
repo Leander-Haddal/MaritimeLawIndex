@@ -17,9 +17,3 @@ const sourceIndexLevels = [
 ];
 
 const sourceDocuments = sourceCatalog.documents;
-const sourcePassages = sourceCatalog.passages;
-
-function sourceImagePath(proof) {
-  const image = proof.image || proof.doc + '-' + proof.page + '.webp';
-  return sourceDocuments[proof.doc].assetFolder + '/evidence/' + encodeURIComponent(image);
-}
